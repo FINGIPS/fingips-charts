@@ -39,5 +39,15 @@ function buildMap(config) {
         tip.show(h + '</table>', event);
       })
       .on('mouseleave', () => { hover.attr('d', null); tip.hide(); });
+
+    // Optional: clicking a surveyed country calls config.onSelect(country name); the
+    // selected country gets a dark outline. Returns select(name) for outside use.
+    if (config.onSelect) {
+      const sel = svg.append('path').attr('fill', 'none').attr('stroke', '#191919').attr('stroke-width', 2.2).attr('pointer-events', 'none');
+      const byName = new Map(features.filter(f => byIso.has(iso(f))).map(f => [byIso.get(iso(f)).country, f]));
+      countries.style('cursor', f => byIso.has(iso(f)) ? 'pointer' : null)
+        .on('click', (event, f) => { const r = byIso.get(iso(f)); if (r) config.onSelect(r.country); });
+      config.mapReady && config.mapReady(name => sel.attr('d', byName.has(name) ? path(byName.get(name)) : null));
+    }
   }).catch(FG.fail);
 }

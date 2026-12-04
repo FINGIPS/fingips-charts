@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FINGIPS: countries and country profiles</title>
+<link rel="stylesheet" href="assets/fingips.css">
+<style>
+  .pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 14px 0 6px; font-size: 14px; }
+  .pick select { font-size: 14px; }
+  .profile h2 { font-size: 18px; margin: 10px 0 2px; }
+  .profile .sub { color: var(--text-secondary); font-size: 13px; margin: 0 0 6px; }
+  .profile h3 { font-size: 14px; margin: 16px 0 4px; }
+  .row { display: grid; grid-template-columns: minmax(150px, 38%) 1fr 56px; gap: 12px; align-items: center; padding: 4px 0; border-bottom: 1px solid var(--rule); font-size: 13px; }
+  .track { position: relative; height: 14px; }
+  .bar { position: absolute; left: 0; top: 2px; height: 10px; background: var(--series-1); border-radius: 0 3px 3px 0; }
+  .ref { position: absolute; top: -2px; height: 18px; border-left: 2px dashed var(--text-primary); }
+  .val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .key { font-size: 12px; color: var(--text-secondary); display: flex; gap: 16px; flex-wrap: wrap; margin: 2px 0 0; }
+  .key span { display: inline-flex; align-items: center; gap: 6px; }
+</style>
+</head>
+<body>
+<p class="fg-title">FINGIPS around the world</p>
+<p class="fg-subtitle">26 countries, surveyed in November and December 2025. Click a country on the map, or choose it below, to see its profile.</p>
+<div id="map" class="fg-chart"></div>
+<div class="pick"><label for="country"><b>Country profile:</b></label> <select id="country"></select></div>
+<div class="key"><span><span class="fg-swatch" style="background:var(--series-1)"></span>Selected country</span><span><span style="display:inline-block;height:12px;border-left:2px dashed #191919"></span>All countries</span></div>
+<div id="profile" class="profile" aria-live="polite"></div>
+<div class="fg-footer">
+  <span>Source: FINGIPS, November–December 2025; unweighted. Asset holdings and financial literacy: main sample (population and investor samples). AI use: investor sample. Factors: share rating the factor very or extremely important, among the 34 factors asked of all respondents; “all countries” is the average across the 26 countries.</span>
+</div>
+<script src="lib/d3.min.js"></script>
+<script src="assets/fingips.js"></script>
+<script src="assets/map.js"></script>
+<script>
+const ALL = 'All countries';
+let outline = () => {};
+Promise.all(['overview', 'ownership', 'finlit', 'ai', 'eaf_country', 'eaf_summary', 'eaf_labels'].map(f => FG.loadJSON(f + '.json')))
+.then(([overview, own, finlit, ai, eafCountry, eafSummary, labels]) => {
+  const find = (rows, c) => rows.find(r => r.country === c);
+  const avg = new Map(eafSummary.map(d => [d.eaf, d.share]));
+  const names = overview.map(r => r.country).sort((a, b) => a.localeCompare(b));
+  const select = document.getElementById('country');
+  names.forEach(n => { const o = document.createElement('option'); o.value = n; o.textContent = n; select.appendChild(o); });
+
+  const bar = (label, v, ref, unit = '%', max = 100) => {
+    const f = x => unit === '%' ? FG.fmt1(x) + '%' : FG.fmt2(x);
+    return `<div class="row"><div>${label}</div>
+      <div class="track" title="All countries: ${f(ref)}"><div class="bar" style="width:${100 * v / max}%"></div>
+      <div class="ref" style="left:${100 * ref / max}%"></div></div><div class="val">${f(v)}</div></div>`;
+  };
+
+  function show(c) {
+    select.value = c;
+    outline(c);
+    const o = find(overview, c), w = find(own, c), wa = find(own, ALL), l = find(finlit, c), la = find(finlit, ALL), a = find(ai, c), aa = find(ai, ALL);
+    const top = eafCountry.filter(d => d.country === c && labels[d.eaf].shown_to === 'all').sort((x, y) => y.share - x.share).slice(0, 5);
+    let h = `<h2>${c}</h2><p class="sub">${FG.fmtInt(o.n_main)} respondents in the main sample (population sample ${FG.fmtInt(o.n_population)}, investor sample ${FG.fmtInt(o.n_investor)})${o.n_validation ? `; validation sample ${FG.fmtInt(o.n_validation)}` : ''}.</p>`;
+    h += '<h3>Asset holdings (share of respondents)</h3>';
+    [['equity_direct', 'Direct equity (individual stocks)'], ['equity_indirect', 'Indirect equity (equity funds and ETFs)'],
+     ['fixed_income', 'Fixed income'], ['real_assets', 'Real assets'], ['crypto', 'Cryptocurrencies'],
+     ['accounts', 'Deposit and savings accounts'], ['other_assets', 'Other assets']]
+      .forEach(([k, lab]) => { h += bar(lab, w[k], wa[k]); });
+    h += '<h3>Financial literacy</h3>';
+    h += bar('All three basic questions correct', l.big3, la.big3);
+    h += bar('All five questions correct', l.all5, la.all5);
+    h += bar('Average number of correct answers (0–5)', l.mean_correct, la.mean_correct, '', 5);
+    h += '<h3>Artificial intelligence</h3>';
+    h += bar('Investors using AI in their investment process', a.adoption, aa.adoption);
+    h += '<h3>Most important factors for investing in stocks</h3>';
+    top.forEach((d, i) => { h += bar(`${i + 1}. ${labels[d.eaf].short}`, d.share, avg.get(d.eaf)); });
+    document.getElementById('profile').innerHTML = h;
+  }
+
+  select.addEventListener('change', () => show(select.value));
+  buildMap({
+    dataFile: 'overview.json', valueKey: 'n_main', valueLabel: 'Respondents (main sample)',
+    details: [{ key: 'n_population', label: 'Population sample' }, { key: 'n_investor', label: 'Investor sample' }, { key: 'n_validation', label: 'Validation sample' }],
+    onSelect: show,
+    mapReady: fn => { outline = fn; outline(select.value); }
+  });
+  show(new URLSearchParams(location.search).get('country') || 'United States');
+}).catch(FG.fail);
+</script>
+</body>
+</html>
