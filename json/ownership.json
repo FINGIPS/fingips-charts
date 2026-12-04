@@ -8,11 +8,7 @@
     "real_assets": 11.3,
     "crypto": 55,
     "accounts": 60.7,
-    "other_assets": 7.1,
-    "sust_direct": 23.6,
-    "sust_indirect": 23.2,
-    "sust_etf": 24.6,
-    "sust_other": 21.1
+    "other_assets": 7.1
   },
   {
     "country": "Australia",
@@ -23,11 +19,7 @@
     "real_assets": 22,
     "crypto": 19.3,
     "accounts": 81,
-    "other_assets": 12.6,
-    "sust_direct": 25,
-    "sust_indirect": 13.3,
-    "sust_etf": 14.7,
-    "sust_other": 13
+    "other_assets": 12.6
   },
   {
     "country": "Brazil",
@@ -38,11 +30,7 @@
     "real_assets": 24.3,
     "crypto": 42.5,
     "accounts": 65.6,
-    "other_assets": 17.2,
-    "sust_direct": 29.2,
-    "sust_indirect": 20.8,
-    "sust_etf": 22.3,
-    "sust_other": 32.6
+    "other_assets": 17.2
   },
   {
     "country": "Canada",
@@ -53,11 +41,7 @@
     "real_assets": 17.8,
     "crypto": 20.9,
     "accounts": 78.7,
-    "other_assets": 12.5,
-    "sust_direct": 25.8,
-    "sust_indirect": 24.8,
-    "sust_etf": 20.1,
-    "sust_other": 17.4
+    "other_assets": 12.5
   },
   {
     "country": "China",
@@ -68,11 +52,7 @@
     "real_assets": 33.2,
     "crypto": 5.8,
     "accounts": 89.4,
-    "other_assets": 18.9,
-    "sust_direct": 45.9,
-    "sust_indirect": 20.6,
-    "sust_etf": 22.3,
-    "sust_other": 22.2
+    "other_assets": 18.9
   },
   {
     "country": "Czech Republic",
@@ -83,11 +63,7 @@
     "real_assets": 24.6,
     "crypto": 32,
     "accounts": 78,
-    "other_assets": 20.4,
-    "sust_direct": 20.5,
-    "sust_indirect": 17.6,
-    "sust_etf": 16.2,
-    "sust_other": 13.8
+    "other_assets": 20.4
   },
   {
     "country": "Finland",
@@ -98,11 +74,7 @@
     "real_assets": 19.2,
     "crypto": 21.3,
     "accounts": 70.1,
-    "other_assets": 8.7,
-    "sust_direct": 21.3,
-    "sust_indirect": 18.2,
-    "sust_etf": 16.2,
-    "sust_other": 7.4
+    "other_assets": 8.7
   },
   {
     "country": "France",
@@ -113,11 +85,7 @@
     "real_assets": 24.6,
     "crypto": 18.7,
     "accounts": 79.2,
-    "other_assets": 20.1,
-    "sust_direct": 33.3,
-    "sust_indirect": 19.8,
-    "sust_etf": 16.1,
-    "sust_other": 15.7
+    "other_assets": 20.1
   },
   {
     "country": "Germany",
@@ -128,11 +96,7 @@
     "real_assets": 24.9,
     "crypto": 22.3,
     "accounts": 64.1,
-    "other_assets": 14.4,
-    "sust_direct": 28.6,
-    "sust_indirect": 22.8,
-    "sust_etf": 25.6,
-    "sust_other": 17.2
+    "other_assets": 14.4
   },
   {
     "country": "India",
@@ -143,11 +107,7 @@
     "real_assets": 46.5,
     "crypto": 28.6,
     "accounts": 87.7,
-    "other_assets": 19.5,
-    "sust_direct": 54.5,
-    "sust_indirect": 54.4,
-    "sust_etf": 42.3,
-    "sust_other": 45
+    "other_assets": 19.5
   },
   {
     "country": "Indonesia",
@@ -158,11 +118,7 @@
     "real_assets": 43.9,
     "crypto": 47.2,
     "accounts": 84.2,
-    "other_assets": 19.2,
-    "sust_direct": 45.4,
-    "sust_indirect": 43.6,
-    "sust_etf": 36.1,
-    "sust_other": 36.8
+    "other_assets": 19.2
   },
   {
     "country": "Italy",
@@ -173,11 +129,7 @@
     "real_assets": 21.9,
     "crypto": 14.2,
     "accounts": 55.4,
-    "other_assets": 11.5,
-    "sust_direct": 27.2,
-    "sust_indirect": 30.4,
-    "sust_etf": 25,
-    "sust_other": 21.8
+    "other_assets": 11.5
   },
   {
     "country": "Japan",
@@ -188,11 +140,7 @@
     "real_assets": 15.4,
     "crypto": 14.5,
     "accounts": 90.7,
-    "other_assets": 12.4,
-    "sust_direct": 13.3,
-    "sust_indirect": 11.1,
-    "sust_etf": 7.1,
-    "sust_other": 6.5
+    "other_assets": 12.4
   },
   {
     "country": "Malaysia",
@@ -203,11 +151,7 @@
     "real_assets": 37,
     "crypto": 33.8,
     "accounts": 88,
-    "other_assets": 23.9,
-    "sust_direct": 33.6,
-    "sust_indirect": 22.9,
-    "sust_etf": 18.8,
-    "sust_other": 20.6
+    "other_assets": 23.9
   },
   {
     "country": "Mexico",
@@ -218,11 +162,7 @@
     "real_assets": 20.7,
     "crypto": 37.3,
     "accounts": 72.9,
-    "other_assets": 8.4,
-    "sust_direct": 23.8,
-    "sust_indirect": 22.4,
-    "sust_etf": 24.8,
-    "sust_other": 23.3
+    "other_assets": 8.4
   },
   {
     "country": "Netherlands",
@@ -233,11 +173,7 @@
     "real_assets": 11.9,
     "crypto": 36.8,
     "accounts": 80.4,
-    "other_assets": 10.5,
-    "sust_direct": 24.5,
-    "sust_indirect": 22.3,
-    "sust_etf": 16.9,
-    "sust_other": 13.1
+    "other_assets": 10.5
   },
   {
     "country": "Philippines",
@@ -248,11 +184,7 @@
     "real_assets": 34.1,
     "crypto": 50.4,
     "accounts": 88.2,
-    "other_assets": 14.4,
-    "sust_direct": 34.9,
-    "sust_indirect": 27.3,
-    "sust_etf": 25.4,
-    "sust_other": 26.6
+    "other_assets": 14.4
   },
   {
     "country": "Poland",
@@ -263,11 +195,7 @@
     "real_assets": 24.7,
     "crypto": 34,
     "accounts": 61.2,
-    "other_assets": 7.5,
-    "sust_direct": 21.9,
-    "sust_indirect": 12.8,
-    "sust_etf": 18.4,
-    "sust_other": 18.1
+    "other_assets": 7.5
   },
   {
     "country": "South Africa",
@@ -278,11 +206,7 @@
     "real_assets": 32.3,
     "crypto": 46.7,
     "accounts": 86,
-    "other_assets": 25.3,
-    "sust_direct": 38.5,
-    "sust_indirect": 31.7,
-    "sust_etf": 37.1,
-    "sust_other": 34.7
+    "other_assets": 25.3
   },
   {
     "country": "South Korea",
@@ -293,11 +217,7 @@
     "real_assets": 31.6,
     "crypto": 26.7,
     "accounts": 86.5,
-    "other_assets": 20.1,
-    "sust_direct": 51.6,
-    "sust_indirect": 24.3,
-    "sust_etf": 22.1,
-    "sust_other": 17.8
+    "other_assets": 20.1
   },
   {
     "country": "Spain",
@@ -308,11 +228,7 @@
     "real_assets": 16.7,
     "crypto": 22.2,
     "accounts": 68,
-    "other_assets": 11.1,
-    "sust_direct": 20.7,
-    "sust_indirect": 22.9,
-    "sust_etf": 17.6,
-    "sust_other": 16.7
+    "other_assets": 11.1
   },
   {
     "country": "Sweden",
@@ -323,11 +239,7 @@
     "real_assets": 17.9,
     "crypto": 17.3,
     "accounts": 77.8,
-    "other_assets": 15.7,
-    "sust_direct": 29.9,
-    "sust_indirect": 29.8,
-    "sust_etf": 25,
-    "sust_other": 17
+    "other_assets": 15.7
   },
   {
     "country": "Türkiye",
@@ -338,11 +250,7 @@
     "real_assets": 61,
     "crypto": 52.8,
     "accounts": 50,
-    "other_assets": 21.4,
-    "sust_direct": 46.6,
-    "sust_indirect": 29.1,
-    "sust_etf": 25.3,
-    "sust_other": 24.7
+    "other_assets": 21.4
   },
   {
     "country": "United Kingdom",
@@ -353,11 +261,7 @@
     "real_assets": 24.7,
     "crypto": 29,
     "accounts": 90.2,
-    "other_assets": 24,
-    "sust_direct": 36.4,
-    "sust_indirect": 24,
-    "sust_etf": 23.7,
-    "sust_other": 24
+    "other_assets": 24
   },
   {
     "country": "United States",
@@ -368,11 +272,7 @@
     "real_assets": 16.7,
     "crypto": 22.5,
     "accounts": 82.5,
-    "other_assets": 11.9,
-    "sust_direct": 28.5,
-    "sust_indirect": 21.2,
-    "sust_etf": 18.2,
-    "sust_other": 16.3
+    "other_assets": 11.9
   },
   {
     "country": "Vietnam",
@@ -383,11 +283,7 @@
     "real_assets": 61.1,
     "crypto": 54.4,
     "accounts": 86.7,
-    "other_assets": 28.9,
-    "sust_direct": 57.1,
-    "sust_indirect": 41.4,
-    "sust_etf": 43,
-    "sust_other": 43
+    "other_assets": 28.9
   },
   {
     "country": "All countries",
@@ -398,10 +294,6 @@
     "real_assets": 27.8,
     "crypto": 31.5,
     "accounts": 76.7,
-    "other_assets": 16,
-    "sust_direct": 32.4,
-    "sust_indirect": 25.1,
-    "sust_etf": 23.3,
-    "sust_other": 21.9
+    "other_assets": 16
   }
 ]
