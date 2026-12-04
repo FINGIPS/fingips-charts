@@ -1,0 +1,8010 @@
+[
+  {
+    "country": "Argentina",
+    "eaf": "EAF01",
+    "mean": 2.58,
+    "share": 22.3,
+    "n": 448
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF02",
+    "mean": 2.5,
+    "share": 21.6,
+    "n": 449
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF03",
+    "mean": 3.16,
+    "share": 40.3,
+    "n": 449
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF04",
+    "mean": 3.24,
+    "share": 42.8,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF05",
+    "mean": 3,
+    "share": 32.9,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF06",
+    "mean": 3.12,
+    "share": 38.3,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF07",
+    "mean": 3.11,
+    "share": 37.9,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF08",
+    "mean": 2.98,
+    "share": 34.6,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF09",
+    "mean": 3.25,
+    "share": 42.9,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF10",
+    "mean": 3.39,
+    "share": 49.4,
+    "n": 939
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF11",
+    "mean": 2.8,
+    "share": 32.3,
+    "n": 845
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF12",
+    "mean": 3.24,
+    "share": 44.2,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF13",
+    "mean": 3.46,
+    "share": 51.1,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF14",
+    "mean": 2.82,
+    "share": 26.5,
+    "n": 795
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF15",
+    "mean": 2.94,
+    "share": 31.8,
+    "n": 795
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF16",
+    "mean": 3.16,
+    "share": 38.6,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF17",
+    "mean": 3.09,
+    "share": 40.4,
+    "n": 939
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF18",
+    "mean": 3.07,
+    "share": 36.3,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF19",
+    "mean": 3.23,
+    "share": 42.3,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF20",
+    "mean": 2.88,
+    "share": 30.1,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF21",
+    "mean": 2.75,
+    "share": 26.3,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF22",
+    "mean": 2.92,
+    "share": 31,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF23",
+    "mean": 3.03,
+    "share": 37.5,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF24",
+    "mean": 3.06,
+    "share": 40.7,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF25",
+    "mean": 2.36,
+    "share": 15,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF26",
+    "mean": 2.11,
+    "share": 11.9,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF27",
+    "mean": 2.47,
+    "share": 18.2,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF28",
+    "mean": 2.98,
+    "share": 31.4,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF29",
+    "mean": 2.99,
+    "share": 31.8,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF30",
+    "mean": 2.52,
+    "share": 21.2,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF31",
+    "mean": 3.23,
+    "share": 41.8,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF32",
+    "mean": 2.98,
+    "share": 36.8,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF33",
+    "mean": 3.28,
+    "share": 44.7,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF34",
+    "mean": 1.99,
+    "share": 15.7,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF35",
+    "mean": 2.47,
+    "share": 20.4,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF36",
+    "mean": 3.15,
+    "share": 40.4,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF37",
+    "mean": 3.37,
+    "share": 47.2,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF38",
+    "mean": 2.79,
+    "share": 23.3,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF39",
+    "mean": 2.8,
+    "share": 24.3,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF40",
+    "mean": 2.89,
+    "share": 27.1,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF41",
+    "mean": 2.9,
+    "share": 28.7,
+    "n": 795
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF42",
+    "mean": 2.68,
+    "share": 28.3,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF43",
+    "mean": 2.66,
+    "share": 28.9,
+    "n": 1244
+  },
+  {
+    "country": "Argentina",
+    "eaf": "EAF44",
+    "mean": 3.29,
+    "share": 43.6,
+    "n": 1244
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF01",
+    "mean": 2.32,
+    "share": 23.7,
+    "n": 376
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF02",
+    "mean": 2.8,
+    "share": 32.2,
+    "n": 376
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF03",
+    "mean": 3.37,
+    "share": 50,
+    "n": 376
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF04",
+    "mean": 3.15,
+    "share": 40.9,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF05",
+    "mean": 2.87,
+    "share": 33.4,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF06",
+    "mean": 3.21,
+    "share": 42.3,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF07",
+    "mean": 3.21,
+    "share": 42,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF08",
+    "mean": 2.95,
+    "share": 37.5,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF09",
+    "mean": 3.32,
+    "share": 47.7,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF10",
+    "mean": 3.08,
+    "share": 43.4,
+    "n": 617
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF11",
+    "mean": 2.76,
+    "share": 33.1,
+    "n": 821
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF12",
+    "mean": 2.64,
+    "share": 31.6,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF13",
+    "mean": 3.24,
+    "share": 44,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF14",
+    "mean": 2.96,
+    "share": 32.7,
+    "n": 652
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF15",
+    "mean": 2.96,
+    "share": 32.5,
+    "n": 652
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF16",
+    "mean": 3.15,
+    "share": 43.5,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF17",
+    "mean": 3.48,
+    "share": 54.3,
+    "n": 617
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF18",
+    "mean": 2.99,
+    "share": 35.6,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF19",
+    "mean": 3.13,
+    "share": 41.6,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF20",
+    "mean": 2.99,
+    "share": 34.9,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF21",
+    "mean": 2.7,
+    "share": 30.1,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF22",
+    "mean": 3.04,
+    "share": 37.4,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF23",
+    "mean": 2.95,
+    "share": 35.6,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF24",
+    "mean": 3.24,
+    "share": 50,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF25",
+    "mean": 2.39,
+    "share": 19.1,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF26",
+    "mean": 1.86,
+    "share": 13.8,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF27",
+    "mean": 2.4,
+    "share": 21.4,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF28",
+    "mean": 3.11,
+    "share": 40.7,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF29",
+    "mean": 3.22,
+    "share": 40.3,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF30",
+    "mean": 2.54,
+    "share": 24.2,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF31",
+    "mean": 3.25,
+    "share": 47.3,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF32",
+    "mean": 3.11,
+    "share": 42.3,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF33",
+    "mean": 3.04,
+    "share": 40.3,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF34",
+    "mean": 2.03,
+    "share": 20.3,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF35",
+    "mean": 2.45,
+    "share": 23.8,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF36",
+    "mean": 3.02,
+    "share": 39,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF37",
+    "mean": 3.57,
+    "share": 57.4,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF38",
+    "mean": 2.85,
+    "share": 29.6,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF39",
+    "mean": 2.96,
+    "share": 31.5,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF40",
+    "mean": 2.99,
+    "share": 34.5,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF41",
+    "mean": 3.04,
+    "share": 36.2,
+    "n": 652
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF42",
+    "mean": 2.84,
+    "share": 32.8,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF43",
+    "mean": 2.68,
+    "share": 31.3,
+    "n": 1028
+  },
+  {
+    "country": "Australia",
+    "eaf": "EAF44",
+    "mean": 3.3,
+    "share": 46.6,
+    "n": 1028
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF01",
+    "mean": 2.83,
+    "share": 31.5,
+    "n": 463
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF02",
+    "mean": 2.49,
+    "share": 25.5,
+    "n": 463
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF03",
+    "mean": 3.4,
+    "share": 52.5,
+    "n": 463
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF04",
+    "mean": 3.62,
+    "share": 61.5,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF05",
+    "mean": 3.33,
+    "share": 49.8,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF06",
+    "mean": 3.62,
+    "share": 62.4,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF07",
+    "mean": 3.6,
+    "share": 60,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF08",
+    "mean": 3.06,
+    "share": 40.5,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF09",
+    "mean": 3.59,
+    "share": 59.3,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF10",
+    "mean": 3.38,
+    "share": 52.4,
+    "n": 902
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF11",
+    "mean": 3.25,
+    "share": 47.3,
+    "n": 986
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF12",
+    "mean": 3.45,
+    "share": 54.8,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF13",
+    "mean": 3.82,
+    "share": 66.9,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF14",
+    "mean": 3.6,
+    "share": 58.6,
+    "n": 737
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF15",
+    "mean": 3.34,
+    "share": 47.1,
+    "n": 737
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF16",
+    "mean": 3.56,
+    "share": 56.8,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF17",
+    "mean": 3.61,
+    "share": 60.5,
+    "n": 902
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF18",
+    "mean": 3.34,
+    "share": 51.1,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF19",
+    "mean": 3.32,
+    "share": 50.5,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF20",
+    "mean": 3.38,
+    "share": 49.8,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF21",
+    "mean": 3.02,
+    "share": 38.5,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF22",
+    "mean": 3.22,
+    "share": 46.2,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF23",
+    "mean": 3.48,
+    "share": 55.8,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF24",
+    "mean": 3.48,
+    "share": 57.4,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF25",
+    "mean": 2.96,
+    "share": 33.2,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF26",
+    "mean": 2.62,
+    "share": 26.5,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF27",
+    "mean": 2.8,
+    "share": 30.4,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF28",
+    "mean": 3.59,
+    "share": 59,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF29",
+    "mean": 3.56,
+    "share": 56.7,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF30",
+    "mean": 3.05,
+    "share": 41.3,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF31",
+    "mean": 3.4,
+    "share": 53.3,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF32",
+    "mean": 3.38,
+    "share": 53.2,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF33",
+    "mean": 3.17,
+    "share": 46.3,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF34",
+    "mean": 2.72,
+    "share": 36.1,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF35",
+    "mean": 3.07,
+    "share": 38.8,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF36",
+    "mean": 3.54,
+    "share": 56.9,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF37",
+    "mean": 3.73,
+    "share": 65.8,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF38",
+    "mean": 3.15,
+    "share": 40.7,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF39",
+    "mean": 3.58,
+    "share": 57,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF40",
+    "mean": 3.19,
+    "share": 41.8,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF41",
+    "mean": 3.61,
+    "share": 58.8,
+    "n": 737
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF42",
+    "mean": 3.4,
+    "share": 53,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF43",
+    "mean": 3.17,
+    "share": 45.8,
+    "n": 1200
+  },
+  {
+    "country": "Brazil",
+    "eaf": "EAF44",
+    "mean": 3.73,
+    "share": 62.7,
+    "n": 1200
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF01",
+    "mean": 2.1,
+    "share": 15.2,
+    "n": 282
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF02",
+    "mean": 2.69,
+    "share": 26.2,
+    "n": 282
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF03",
+    "mean": 3.25,
+    "share": 46.5,
+    "n": 282
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF04",
+    "mean": 3.24,
+    "share": 43.9,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF05",
+    "mean": 2.83,
+    "share": 29.6,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF06",
+    "mean": 3.2,
+    "share": 40.4,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF07",
+    "mean": 3.15,
+    "share": 38.5,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF08",
+    "mean": 2.94,
+    "share": 35.4,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF09",
+    "mean": 3.31,
+    "share": 46.1,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF10",
+    "mean": 3.06,
+    "share": 42.8,
+    "n": 670
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF11",
+    "mean": 2.77,
+    "share": 32.1,
+    "n": 767
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF12",
+    "mean": 2.5,
+    "share": 27.1,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF13",
+    "mean": 3.13,
+    "share": 41.8,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF14",
+    "mean": 2.8,
+    "share": 29,
+    "n": 786
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF15",
+    "mean": 2.77,
+    "share": 29.5,
+    "n": 786
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF16",
+    "mean": 3.12,
+    "share": 41.9,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF17",
+    "mean": 3.44,
+    "share": 57.9,
+    "n": 670
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF18",
+    "mean": 3,
+    "share": 39.5,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF19",
+    "mean": 3.05,
+    "share": 40,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF20",
+    "mean": 2.87,
+    "share": 31.2,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF21",
+    "mean": 2.47,
+    "share": 22.3,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF22",
+    "mean": 2.87,
+    "share": 32,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF23",
+    "mean": 2.8,
+    "share": 32.2,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF24",
+    "mean": 3.32,
+    "share": 53.5,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF25",
+    "mean": 2.17,
+    "share": 14.5,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF26",
+    "mean": 1.74,
+    "share": 10.2,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF27",
+    "mean": 2.33,
+    "share": 19.1,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF28",
+    "mean": 3.01,
+    "share": 36,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF29",
+    "mean": 3.02,
+    "share": 34.6,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF30",
+    "mean": 2.49,
+    "share": 21.5,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF31",
+    "mean": 3.11,
+    "share": 41.8,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF32",
+    "mean": 2.93,
+    "share": 39,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF33",
+    "mean": 2.9,
+    "share": 35.2,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF34",
+    "mean": 1.96,
+    "share": 17.2,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF35",
+    "mean": 2.29,
+    "share": 18.4,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF36",
+    "mean": 2.89,
+    "share": 34.6,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF37",
+    "mean": 3.51,
+    "share": 55.8,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF38",
+    "mean": 2.66,
+    "share": 25,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF39",
+    "mean": 2.77,
+    "share": 27.1,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF40",
+    "mean": 2.84,
+    "share": 30.2,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF41",
+    "mean": 2.95,
+    "share": 31.7,
+    "n": 786
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF42",
+    "mean": 2.75,
+    "share": 30.9,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF43",
+    "mean": 2.53,
+    "share": 25.3,
+    "n": 1068
+  },
+  {
+    "country": "Canada",
+    "eaf": "EAF44",
+    "mean": 3.15,
+    "share": 42.4,
+    "n": 1068
+  },
+  {
+    "country": "China",
+    "eaf": "EAF01",
+    "mean": 3.15,
+    "share": 39.2,
+    "n": 278
+  },
+  {
+    "country": "China",
+    "eaf": "EAF02",
+    "mean": 3.02,
+    "share": 31.7,
+    "n": 278
+  },
+  {
+    "country": "China",
+    "eaf": "EAF03",
+    "mean": 3.24,
+    "share": 39.6,
+    "n": 278
+  },
+  {
+    "country": "China",
+    "eaf": "EAF04",
+    "mean": 3.55,
+    "share": 56.1,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF05",
+    "mean": 3.41,
+    "share": 48.8,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF06",
+    "mean": 3.56,
+    "share": 55.2,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF07",
+    "mean": 3.59,
+    "share": 57.3,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF08",
+    "mean": 3.39,
+    "share": 48.1,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF09",
+    "mean": 3.61,
+    "share": 57.5,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF10",
+    "mean": 3.44,
+    "share": 51.9,
+    "n": 891
+  },
+  {
+    "country": "China",
+    "eaf": "EAF11",
+    "mean": 3.29,
+    "share": 44.3,
+    "n": 1016
+  },
+  {
+    "country": "China",
+    "eaf": "EAF12",
+    "mean": 3.4,
+    "share": 49.5,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF13",
+    "mean": 3.63,
+    "share": 61.4,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF14",
+    "mean": 3.48,
+    "share": 50.8,
+    "n": 828
+  },
+  {
+    "country": "China",
+    "eaf": "EAF15",
+    "mean": 3.52,
+    "share": 53.3,
+    "n": 828
+  },
+  {
+    "country": "China",
+    "eaf": "EAF16",
+    "mean": 3.42,
+    "share": 49,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF17",
+    "mean": 3.29,
+    "share": 45.6,
+    "n": 891
+  },
+  {
+    "country": "China",
+    "eaf": "EAF18",
+    "mean": 3.47,
+    "share": 52.3,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF19",
+    "mean": 3.28,
+    "share": 45.5,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF20",
+    "mean": 3.34,
+    "share": 43.4,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF21",
+    "mean": 3.28,
+    "share": 42.3,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF22",
+    "mean": 3.68,
+    "share": 61.7,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF23",
+    "mean": 3.34,
+    "share": 44.8,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF24",
+    "mean": 3.59,
+    "share": 59.7,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF25",
+    "mean": 3.32,
+    "share": 44.8,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF26",
+    "mean": 3.25,
+    "share": 39.5,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF27",
+    "mean": 3.4,
+    "share": 45.9,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF28",
+    "mean": 3.68,
+    "share": 63.3,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF29",
+    "mean": 3.62,
+    "share": 58.9,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF30",
+    "mean": 3.51,
+    "share": 53.7,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF31",
+    "mean": 3.62,
+    "share": 59,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF32",
+    "mean": 3.54,
+    "share": 56.1,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF33",
+    "mean": 3.48,
+    "share": 53.5,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF34",
+    "mean": 3.07,
+    "share": 39.5,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF35",
+    "mean": 3.49,
+    "share": 52.2,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF36",
+    "mean": 3.58,
+    "share": 58,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF37",
+    "mean": 3.62,
+    "share": 58.6,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF38",
+    "mean": 3.45,
+    "share": 48.6,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF39",
+    "mean": 3.51,
+    "share": 51.9,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF40",
+    "mean": 3.51,
+    "share": 52.2,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF41",
+    "mean": 3.62,
+    "share": 56.9,
+    "n": 828
+  },
+  {
+    "country": "China",
+    "eaf": "EAF42",
+    "mean": 3.43,
+    "share": 50,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF43",
+    "mean": 3.32,
+    "share": 45,
+    "n": 1106
+  },
+  {
+    "country": "China",
+    "eaf": "EAF44",
+    "mean": 3.61,
+    "share": 57.2,
+    "n": 1106
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF01",
+    "mean": 2.58,
+    "share": 21.2,
+    "n": 406
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF02",
+    "mean": 2.75,
+    "share": 26.4,
+    "n": 406
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF03",
+    "mean": 3.5,
+    "share": 55.9,
+    "n": 406
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF04",
+    "mean": 3.16,
+    "share": 40.7,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF05",
+    "mean": 2.9,
+    "share": 29.3,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF06",
+    "mean": 3.1,
+    "share": 37.9,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF07",
+    "mean": 3.13,
+    "share": 37.9,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF08",
+    "mean": 2.97,
+    "share": 32.2,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF09",
+    "mean": 3.19,
+    "share": 43.3,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF10",
+    "mean": 3.22,
+    "share": 45.6,
+    "n": 798
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF11",
+    "mean": 2.72,
+    "share": 29.3,
+    "n": 727
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF12",
+    "mean": 2.92,
+    "share": 35.1,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF13",
+    "mean": 3.45,
+    "share": 52.4,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF14",
+    "mean": 2.91,
+    "share": 28.3,
+    "n": 706
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF15",
+    "mean": 3.03,
+    "share": 33.7,
+    "n": 706
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF16",
+    "mean": 3.12,
+    "share": 37.8,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF17",
+    "mean": 3.03,
+    "share": 39,
+    "n": 798
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF18",
+    "mean": 3.18,
+    "share": 43.3,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF19",
+    "mean": 3.25,
+    "share": 44.8,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF20",
+    "mean": 3.07,
+    "share": 33.8,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF21",
+    "mean": 2.71,
+    "share": 24.7,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF22",
+    "mean": 3.13,
+    "share": 37.1,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF23",
+    "mean": 2.78,
+    "share": 30.6,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF24",
+    "mean": 2.99,
+    "share": 40.4,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF25",
+    "mean": 2.38,
+    "share": 13.8,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF26",
+    "mean": 1.82,
+    "share": 7,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF27",
+    "mean": 2.54,
+    "share": 19.6,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF28",
+    "mean": 3.15,
+    "share": 38,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF29",
+    "mean": 2.98,
+    "share": 30.1,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF30",
+    "mean": 2.41,
+    "share": 15.9,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF31",
+    "mean": 3.42,
+    "share": 51.1,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF32",
+    "mean": 3.2,
+    "share": 46.4,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF33",
+    "mean": 2.88,
+    "share": 34.7,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF34",
+    "mean": 1.83,
+    "share": 10.9,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF35",
+    "mean": 2.54,
+    "share": 20.2,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF36",
+    "mean": 3.1,
+    "share": 39.2,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF37",
+    "mean": 3.52,
+    "share": 56.5,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF38",
+    "mean": 2.83,
+    "share": 28.2,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF39",
+    "mean": 2.97,
+    "share": 29.9,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF40",
+    "mean": 3,
+    "share": 32.6,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF41",
+    "mean": 3.03,
+    "share": 31.7,
+    "n": 706
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF42",
+    "mean": 2.75,
+    "share": 28.1,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF43",
+    "mean": 2.64,
+    "share": 25.4,
+    "n": 1112
+  },
+  {
+    "country": "Czech Republic",
+    "eaf": "EAF44",
+    "mean": 3.19,
+    "share": 39,
+    "n": 1112
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF01",
+    "mean": 2.48,
+    "share": 19.3,
+    "n": 290
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF02",
+    "mean": 2.9,
+    "share": 27.9,
+    "n": 290
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF03",
+    "mean": 3.48,
+    "share": 52.4,
+    "n": 290
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF04",
+    "mean": 3.08,
+    "share": 38,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF05",
+    "mean": 2.76,
+    "share": 25.2,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF06",
+    "mean": 2.91,
+    "share": 29.4,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF07",
+    "mean": 2.94,
+    "share": 29.5,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF08",
+    "mean": 2.47,
+    "share": 18.7,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF09",
+    "mean": 2.97,
+    "share": 32.7,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF10",
+    "mean": 3.05,
+    "share": 40.3,
+    "n": 692
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF11",
+    "mean": 2.69,
+    "share": 26,
+    "n": 766
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF12",
+    "mean": 2.35,
+    "share": 19.3,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF13",
+    "mean": 3.08,
+    "share": 38.9,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF14",
+    "mean": 2.77,
+    "share": 24.9,
+    "n": 827
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF15",
+    "mean": 2.57,
+    "share": 21,
+    "n": 827
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF16",
+    "mean": 2.96,
+    "share": 31.8,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF17",
+    "mean": 2.98,
+    "share": 36.3,
+    "n": 692
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF18",
+    "mean": 3.08,
+    "share": 40.1,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF19",
+    "mean": 3.11,
+    "share": 41.5,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF20",
+    "mean": 2.71,
+    "share": 22.8,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF21",
+    "mean": 2.59,
+    "share": 20.9,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF22",
+    "mean": 2.87,
+    "share": 30.2,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF23",
+    "mean": 2.46,
+    "share": 22.8,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF24",
+    "mean": 2.38,
+    "share": 26.1,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF25",
+    "mean": 2.3,
+    "share": 12.6,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF26",
+    "mean": 1.69,
+    "share": 6.6,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF27",
+    "mean": 2.27,
+    "share": 14.9,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF28",
+    "mean": 2.9,
+    "share": 28.6,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF29",
+    "mean": 2.83,
+    "share": 25.1,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF30",
+    "mean": 2.16,
+    "share": 13.1,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF31",
+    "mean": 2.78,
+    "share": 30.4,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF32",
+    "mean": 2.83,
+    "share": 31.6,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF33",
+    "mean": 2.64,
+    "share": 28.5,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF34",
+    "mean": 1.79,
+    "share": 10.8,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF35",
+    "mean": 2.04,
+    "share": 9.8,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF36",
+    "mean": 2.9,
+    "share": 34.6,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF37",
+    "mean": 3.54,
+    "share": 55.7,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF38",
+    "mean": 2.52,
+    "share": 16.7,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF39",
+    "mean": 2.64,
+    "share": 21,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF40",
+    "mean": 2.74,
+    "share": 21.8,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF41",
+    "mean": 2.84,
+    "share": 27.2,
+    "n": 827
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF42",
+    "mean": 2.72,
+    "share": 27.3,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF43",
+    "mean": 2.52,
+    "share": 22.4,
+    "n": 1117
+  },
+  {
+    "country": "Finland",
+    "eaf": "EAF44",
+    "mean": 3.14,
+    "share": 38.4,
+    "n": 1117
+  },
+  {
+    "country": "France",
+    "eaf": "EAF01",
+    "mean": 2.42,
+    "share": 18.6,
+    "n": 371
+  },
+  {
+    "country": "France",
+    "eaf": "EAF02",
+    "mean": 2.89,
+    "share": 28,
+    "n": 371
+  },
+  {
+    "country": "France",
+    "eaf": "EAF03",
+    "mean": 3.56,
+    "share": 57.1,
+    "n": 371
+  },
+  {
+    "country": "France",
+    "eaf": "EAF04",
+    "mean": 3.55,
+    "share": 57.3,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF05",
+    "mean": 3.2,
+    "share": 41.7,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF06",
+    "mean": 3.41,
+    "share": 50.6,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF07",
+    "mean": 3.44,
+    "share": 50.2,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF08",
+    "mean": 3.1,
+    "share": 38.9,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF09",
+    "mean": 3.53,
+    "share": 55.9,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF10",
+    "mean": 3.09,
+    "share": 42,
+    "n": 619
+  },
+  {
+    "country": "France",
+    "eaf": "EAF11",
+    "mean": 2.94,
+    "share": 36.1,
+    "n": 796
+  },
+  {
+    "country": "France",
+    "eaf": "EAF12",
+    "mean": 3.02,
+    "share": 39.3,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF13",
+    "mean": 3.29,
+    "share": 47.6,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF14",
+    "mean": 2.61,
+    "share": 20.2,
+    "n": 643
+  },
+  {
+    "country": "France",
+    "eaf": "EAF15",
+    "mean": 2.79,
+    "share": 24.6,
+    "n": 643
+  },
+  {
+    "country": "France",
+    "eaf": "EAF16",
+    "mean": 3.14,
+    "share": 39.1,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF17",
+    "mean": 3.25,
+    "share": 50.1,
+    "n": 619
+  },
+  {
+    "country": "France",
+    "eaf": "EAF18",
+    "mean": 3.21,
+    "share": 44.3,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF19",
+    "mean": 3.05,
+    "share": 41.3,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF20",
+    "mean": 2.98,
+    "share": 33.4,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF21",
+    "mean": 2.63,
+    "share": 23,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF22",
+    "mean": 3.06,
+    "share": 36.4,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF23",
+    "mean": 3.39,
+    "share": 50.6,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF24",
+    "mean": 3.12,
+    "share": 45.1,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF25",
+    "mean": 2.46,
+    "share": 17.5,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF26",
+    "mean": 1.71,
+    "share": 9.8,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF27",
+    "mean": 2.44,
+    "share": 18.9,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF28",
+    "mean": 3.06,
+    "share": 37.3,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF29",
+    "mean": 3.03,
+    "share": 34.2,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF30",
+    "mean": 2.67,
+    "share": 26.7,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF31",
+    "mean": 3.25,
+    "share": 45.8,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF32",
+    "mean": 3.39,
+    "share": 53.5,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF33",
+    "mean": 3.29,
+    "share": 48.9,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF34",
+    "mean": 1.83,
+    "share": 13,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF35",
+    "mean": 2.46,
+    "share": 20,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF36",
+    "mean": 3.16,
+    "share": 43.1,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF37",
+    "mean": 3.52,
+    "share": 57.9,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF38",
+    "mean": 2.69,
+    "share": 24.1,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF39",
+    "mean": 2.77,
+    "share": 24.8,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF40",
+    "mean": 2.92,
+    "share": 30.2,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF41",
+    "mean": 2.79,
+    "share": 24.7,
+    "n": 643
+  },
+  {
+    "country": "France",
+    "eaf": "EAF42",
+    "mean": 3,
+    "share": 37.9,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF43",
+    "mean": 2.81,
+    "share": 31.8,
+    "n": 1014
+  },
+  {
+    "country": "France",
+    "eaf": "EAF44",
+    "mean": 3.61,
+    "share": 60.3,
+    "n": 1014
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF01",
+    "mean": 2.09,
+    "share": 17.1,
+    "n": 292
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF02",
+    "mean": 2.38,
+    "share": 16.8,
+    "n": 292
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF03",
+    "mean": 3.55,
+    "share": 55.5,
+    "n": 292
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF04",
+    "mean": 3.28,
+    "share": 44.8,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF05",
+    "mean": 3.01,
+    "share": 34.8,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF06",
+    "mean": 3.14,
+    "share": 37.9,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF07",
+    "mean": 3.17,
+    "share": 38.8,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF08",
+    "mean": 2.88,
+    "share": 30.4,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF09",
+    "mean": 3.2,
+    "share": 42.3,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF10",
+    "mean": 2.75,
+    "share": 31.4,
+    "n": 650
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF11",
+    "mean": 2.65,
+    "share": 30.3,
+    "n": 564
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF12",
+    "mean": 2.73,
+    "share": 30.5,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF13",
+    "mean": 3.23,
+    "share": 43,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF14",
+    "mean": 3,
+    "share": 33.2,
+    "n": 741
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF15",
+    "mean": 3,
+    "share": 32.1,
+    "n": 741
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF16",
+    "mean": 3.07,
+    "share": 35.3,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF17",
+    "mean": 3.25,
+    "share": 47.2,
+    "n": 650
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF18",
+    "mean": 3.05,
+    "share": 39.1,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF19",
+    "mean": 3.08,
+    "share": 39.9,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF20",
+    "mean": 3,
+    "share": 35.5,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF21",
+    "mean": 2.63,
+    "share": 25.1,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF22",
+    "mean": 2.95,
+    "share": 33.2,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF23",
+    "mean": 2.83,
+    "share": 33.1,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF24",
+    "mean": 2.95,
+    "share": 37.5,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF25",
+    "mean": 2.39,
+    "share": 17.7,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF26",
+    "mean": 1.83,
+    "share": 11.9,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF27",
+    "mean": 2.39,
+    "share": 19.1,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF28",
+    "mean": 3.15,
+    "share": 38.4,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF29",
+    "mean": 3.02,
+    "share": 32.8,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF30",
+    "mean": 2.32,
+    "share": 20.4,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF31",
+    "mean": 3.04,
+    "share": 38.4,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF32",
+    "mean": 2.99,
+    "share": 38.8,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF33",
+    "mean": 3.04,
+    "share": 40.3,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF34",
+    "mean": 1.78,
+    "share": 14.1,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF35",
+    "mean": 2.45,
+    "share": 20.1,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF36",
+    "mean": 3,
+    "share": 37.6,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF37",
+    "mean": 3.4,
+    "share": 49.4,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF38",
+    "mean": 2.68,
+    "share": 24.6,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF39",
+    "mean": 2.86,
+    "share": 29.2,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF40",
+    "mean": 2.83,
+    "share": 28.5,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF41",
+    "mean": 2.87,
+    "share": 26.5,
+    "n": 741
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF42",
+    "mean": 2.84,
+    "share": 31.1,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF43",
+    "mean": 2.72,
+    "share": 28.6,
+    "n": 1033
+  },
+  {
+    "country": "Germany",
+    "eaf": "EAF44",
+    "mean": 3.33,
+    "share": 46.3,
+    "n": 1033
+  },
+  {
+    "country": "India",
+    "eaf": "EAF01",
+    "mean": 2.81,
+    "share": 29.3,
+    "n": 140
+  },
+  {
+    "country": "India",
+    "eaf": "EAF02",
+    "mean": 2.84,
+    "share": 31.4,
+    "n": 140
+  },
+  {
+    "country": "India",
+    "eaf": "EAF03",
+    "mean": 3.24,
+    "share": 47.1,
+    "n": 140
+  },
+  {
+    "country": "India",
+    "eaf": "EAF04",
+    "mean": 3.58,
+    "share": 60.4,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF05",
+    "mean": 3.26,
+    "share": 45.8,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF06",
+    "mean": 3.56,
+    "share": 57.6,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF07",
+    "mean": 3.5,
+    "share": 55.7,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF08",
+    "mean": 3.42,
+    "share": 52.2,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF09",
+    "mean": 3.72,
+    "share": 64.8,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF10",
+    "mean": 3.62,
+    "share": 62.3,
+    "n": 856
+  },
+  {
+    "country": "India",
+    "eaf": "EAF11",
+    "mean": 3.31,
+    "share": 49.7,
+    "n": 913
+  },
+  {
+    "country": "India",
+    "eaf": "EAF12",
+    "mean": 3.46,
+    "share": 55.4,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF13",
+    "mean": 3.84,
+    "share": 68.7,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF14",
+    "mean": 3.59,
+    "share": 60.5,
+    "n": 931
+  },
+  {
+    "country": "India",
+    "eaf": "EAF15",
+    "mean": 3.62,
+    "share": 58.9,
+    "n": 931
+  },
+  {
+    "country": "India",
+    "eaf": "EAF16",
+    "mean": 3.71,
+    "share": 64.4,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF17",
+    "mean": 3.72,
+    "share": 64.7,
+    "n": 856
+  },
+  {
+    "country": "India",
+    "eaf": "EAF18",
+    "mean": 3.5,
+    "share": 55.9,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF19",
+    "mean": 3.58,
+    "share": 60.6,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF20",
+    "mean": 3.56,
+    "share": 57.2,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF21",
+    "mean": 3.42,
+    "share": 50.9,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF22",
+    "mean": 3.31,
+    "share": 49.5,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF23",
+    "mean": 3.32,
+    "share": 50,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF24",
+    "mean": 3.87,
+    "share": 70.2,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF25",
+    "mean": 3.3,
+    "share": 46.5,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF26",
+    "mean": 2.95,
+    "share": 35.3,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF27",
+    "mean": 3.25,
+    "share": 44.1,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF28",
+    "mean": 3.72,
+    "share": 64.1,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF29",
+    "mean": 3.6,
+    "share": 58.1,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF30",
+    "mean": 3.11,
+    "share": 44.4,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF31",
+    "mean": 3.65,
+    "share": 63.4,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF32",
+    "mean": 3.66,
+    "share": 63.3,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF33",
+    "mean": 3.56,
+    "share": 58.1,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF34",
+    "mean": 3.11,
+    "share": 45.6,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF35",
+    "mean": 3.42,
+    "share": 51.9,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF36",
+    "mean": 3.61,
+    "share": 60,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF37",
+    "mean": 3.82,
+    "share": 69,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF38",
+    "mean": 3.37,
+    "share": 50.8,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF39",
+    "mean": 3.56,
+    "share": 55.9,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF40",
+    "mean": 3.44,
+    "share": 52.5,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF41",
+    "mean": 3.7,
+    "share": 62.8,
+    "n": 931
+  },
+  {
+    "country": "India",
+    "eaf": "EAF42",
+    "mean": 3.46,
+    "share": 54.6,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF43",
+    "mean": 3.24,
+    "share": 47.5,
+    "n": 1071
+  },
+  {
+    "country": "India",
+    "eaf": "EAF44",
+    "mean": 3.73,
+    "share": 64.3,
+    "n": 1071
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF01",
+    "mean": 2.88,
+    "share": 28.3,
+    "n": 332
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF02",
+    "mean": 2.81,
+    "share": 28.6,
+    "n": 332
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF03",
+    "mean": 3.18,
+    "share": 40.4,
+    "n": 332
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF04",
+    "mean": 3.55,
+    "share": 56.1,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF05",
+    "mean": 3.21,
+    "share": 41.5,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF06",
+    "mean": 3.64,
+    "share": 60.2,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF07",
+    "mean": 3.59,
+    "share": 57.7,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF08",
+    "mean": 3.37,
+    "share": 47.6,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF09",
+    "mean": 3.68,
+    "share": 60.3,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF10",
+    "mean": 3.73,
+    "share": 62.6,
+    "n": 950
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF11",
+    "mean": 3.29,
+    "share": 45.7,
+    "n": 1045
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF12",
+    "mean": 3.62,
+    "share": 60.1,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF13",
+    "mean": 3.83,
+    "share": 67.3,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF14",
+    "mean": 3.57,
+    "share": 56.7,
+    "n": 816
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF15",
+    "mean": 3.66,
+    "share": 58.9,
+    "n": 816
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF16",
+    "mean": 3.68,
+    "share": 60.8,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF17",
+    "mean": 3.71,
+    "share": 62.8,
+    "n": 950
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF18",
+    "mean": 3.28,
+    "share": 43.1,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF19",
+    "mean": 3.5,
+    "share": 54.3,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF20",
+    "mean": 3.22,
+    "share": 41.8,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF21",
+    "mean": 2.9,
+    "share": 33.9,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF22",
+    "mean": 3.34,
+    "share": 48.3,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF23",
+    "mean": 3.33,
+    "share": 45.3,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF24",
+    "mean": 3.64,
+    "share": 58.9,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF25",
+    "mean": 3.28,
+    "share": 38.8,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF26",
+    "mean": 3.08,
+    "share": 33.3,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF27",
+    "mean": 3.28,
+    "share": 40.1,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF28",
+    "mean": 3.68,
+    "share": 61.2,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF29",
+    "mean": 3.64,
+    "share": 58.6,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF30",
+    "mean": 3.14,
+    "share": 40.6,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF31",
+    "mean": 3.61,
+    "share": 59.5,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF32",
+    "mean": 3.42,
+    "share": 50.5,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF33",
+    "mean": 3.77,
+    "share": 63.2,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF34",
+    "mean": 3.53,
+    "share": 53.9,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF35",
+    "mean": 3.3,
+    "share": 43.9,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF36",
+    "mean": 3.47,
+    "share": 53.3,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF37",
+    "mean": 3.86,
+    "share": 68.7,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF38",
+    "mean": 3.38,
+    "share": 45.7,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF39",
+    "mean": 3.39,
+    "share": 44.9,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF40",
+    "mean": 3.31,
+    "share": 44.6,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF41",
+    "mean": 3.9,
+    "share": 69.4,
+    "n": 816
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF42",
+    "mean": 3.54,
+    "share": 56.4,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF43",
+    "mean": 3.3,
+    "share": 47.1,
+    "n": 1148
+  },
+  {
+    "country": "Indonesia",
+    "eaf": "EAF44",
+    "mean": 3.75,
+    "share": 62.4,
+    "n": 1148
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF01",
+    "mean": 2.43,
+    "share": 22,
+    "n": 323
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF02",
+    "mean": 2.65,
+    "share": 21.6,
+    "n": 324
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF03",
+    "mean": 3.66,
+    "share": 60.2,
+    "n": 324
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF04",
+    "mean": 3.51,
+    "share": 53.6,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF05",
+    "mean": 3.12,
+    "share": 36,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF06",
+    "mean": 3.39,
+    "share": 47.5,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF07",
+    "mean": 3.37,
+    "share": 47.1,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF08",
+    "mean": 3.03,
+    "share": 33.4,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF09",
+    "mean": 3.51,
+    "share": 53.9,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF10",
+    "mean": 3.32,
+    "share": 48.8,
+    "n": 687
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF11",
+    "mean": 3.05,
+    "share": 38.6,
+    "n": 900
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF12",
+    "mean": 2.98,
+    "share": 39,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF13",
+    "mean": 3.69,
+    "share": 61.3,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF14",
+    "mean": 3.04,
+    "share": 29.9,
+    "n": 710
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF15",
+    "mean": 3.18,
+    "share": 36.9,
+    "n": 710
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF16",
+    "mean": 3.32,
+    "share": 45.1,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF17",
+    "mean": 3.38,
+    "share": 48.3,
+    "n": 687
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF18",
+    "mean": 3.35,
+    "share": 47.6,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF19",
+    "mean": 3.25,
+    "share": 45.5,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF20",
+    "mean": 3.09,
+    "share": 36.9,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF21",
+    "mean": 2.85,
+    "share": 28.1,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF22",
+    "mean": 3.18,
+    "share": 42.1,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF23",
+    "mean": 3.36,
+    "share": 47.4,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF24",
+    "mean": 3.51,
+    "share": 58.6,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF25",
+    "mean": 2.41,
+    "share": 14.5,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF26",
+    "mean": 1.79,
+    "share": 8.5,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF27",
+    "mean": 2.48,
+    "share": 17.3,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF28",
+    "mean": 3.35,
+    "share": 43.8,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF29",
+    "mean": 3.31,
+    "share": 40.9,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF30",
+    "mean": 2.88,
+    "share": 29.8,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF31",
+    "mean": 3.41,
+    "share": 50.5,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF32",
+    "mean": 3.29,
+    "share": 48.5,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF33",
+    "mean": 3.49,
+    "share": 51.9,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF34",
+    "mean": 2.15,
+    "share": 18.1,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF35",
+    "mean": 2.86,
+    "share": 29.8,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF36",
+    "mean": 3.3,
+    "share": 45.6,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF37",
+    "mean": 3.62,
+    "share": 60.2,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF38",
+    "mean": 3.18,
+    "share": 37.1,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF39",
+    "mean": 3.17,
+    "share": 34.5,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF40",
+    "mean": 3.25,
+    "share": 40,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF41",
+    "mean": 3.29,
+    "share": 39.2,
+    "n": 710
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF42",
+    "mean": 3.08,
+    "share": 38.9,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF43",
+    "mean": 2.89,
+    "share": 32.2,
+    "n": 1034
+  },
+  {
+    "country": "Italy",
+    "eaf": "EAF44",
+    "mean": 3.54,
+    "share": 55,
+    "n": 1034
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF01",
+    "mean": 2.58,
+    "share": 25.9,
+    "n": 282
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF02",
+    "mean": 2.88,
+    "share": 29.8,
+    "n": 282
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF03",
+    "mean": 3.52,
+    "share": 55.3,
+    "n": 282
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF04",
+    "mean": 3.06,
+    "share": 36.9,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF05",
+    "mean": 2.9,
+    "share": 26.8,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF06",
+    "mean": 3.31,
+    "share": 43.7,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF07",
+    "mean": 3.3,
+    "share": 43.7,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF08",
+    "mean": 3.03,
+    "share": 32,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF09",
+    "mean": 3.16,
+    "share": 40.3,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF10",
+    "mean": 3.06,
+    "share": 41.6,
+    "n": 645
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF11",
+    "mean": 2.58,
+    "share": 23.4,
+    "n": 672
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF12",
+    "mean": 2.79,
+    "share": 30.8,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF13",
+    "mean": 3.34,
+    "share": 47.2,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF14",
+    "mean": 2.8,
+    "share": 26.5,
+    "n": 777
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF15",
+    "mean": 2.6,
+    "share": 19.2,
+    "n": 777
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF16",
+    "mean": 3.16,
+    "share": 39.3,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF17",
+    "mean": 3.12,
+    "share": 41.7,
+    "n": 645
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF18",
+    "mean": 3.15,
+    "share": 39.9,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF19",
+    "mean": 2.78,
+    "share": 28.6,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF20",
+    "mean": 2.84,
+    "share": 26.3,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF21",
+    "mean": 2.61,
+    "share": 19.3,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF22",
+    "mean": 3.32,
+    "share": 46.5,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF23",
+    "mean": 2.68,
+    "share": 26.3,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF24",
+    "mean": 2.54,
+    "share": 24.9,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF25",
+    "mean": 2.41,
+    "share": 12.3,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF26",
+    "mean": 1.97,
+    "share": 9.7,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF27",
+    "mean": 2.24,
+    "share": 12.4,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF28",
+    "mean": 3.08,
+    "share": 34.2,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF29",
+    "mean": 3.13,
+    "share": 34.1,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF30",
+    "mean": 2.62,
+    "share": 22.9,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF31",
+    "mean": 3.64,
+    "share": 58.6,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF32",
+    "mean": 2.88,
+    "share": 34.4,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF33",
+    "mean": 2.85,
+    "share": 30.9,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF34",
+    "mean": 1.9,
+    "share": 11.9,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF35",
+    "mean": 2.7,
+    "share": 21.2,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF36",
+    "mean": 2.67,
+    "share": 24.6,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF37",
+    "mean": 3.56,
+    "share": 50.8,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF38",
+    "mean": 2.76,
+    "share": 22.4,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF39",
+    "mean": 2.7,
+    "share": 21.9,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF40",
+    "mean": 2.82,
+    "share": 24.5,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF41",
+    "mean": 2.87,
+    "share": 25.2,
+    "n": 777
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF42",
+    "mean": 2.89,
+    "share": 29.2,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF43",
+    "mean": 2.6,
+    "share": 21.6,
+    "n": 1059
+  },
+  {
+    "country": "Japan",
+    "eaf": "EAF44",
+    "mean": 3.2,
+    "share": 38.4,
+    "n": 1059
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF01",
+    "mean": 2.76,
+    "share": 26.7,
+    "n": 307
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF02",
+    "mean": 2.88,
+    "share": 31.3,
+    "n": 307
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF03",
+    "mean": 3.37,
+    "share": 46.6,
+    "n": 307
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF04",
+    "mean": 3.77,
+    "share": 65.2,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF05",
+    "mean": 3.43,
+    "share": 51.7,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF06",
+    "mean": 3.66,
+    "share": 60.2,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF07",
+    "mean": 3.69,
+    "share": 59.9,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF08",
+    "mean": 3.35,
+    "share": 47.9,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF09",
+    "mean": 3.72,
+    "share": 63.5,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF10",
+    "mean": 3.86,
+    "share": 69.4,
+    "n": 837
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF11",
+    "mean": 3.36,
+    "share": 48.8,
+    "n": 807
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF12",
+    "mean": 3.5,
+    "share": 54.5,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF13",
+    "mean": 3.9,
+    "share": 69.5,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF14",
+    "mean": 3.4,
+    "share": 48.6,
+    "n": 733
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF15",
+    "mean": 3.53,
+    "share": 55.5,
+    "n": 733
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF16",
+    "mean": 3.62,
+    "share": 57.7,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF17",
+    "mean": 3.83,
+    "share": 67.1,
+    "n": 837
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF18",
+    "mean": 3.54,
+    "share": 56.8,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF19",
+    "mean": 3.61,
+    "share": 57.9,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF20",
+    "mean": 3.29,
+    "share": 43.6,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF21",
+    "mean": 3.02,
+    "share": 36.3,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF22",
+    "mean": 3.45,
+    "share": 48.8,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF23",
+    "mean": 3.44,
+    "share": 51.2,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF24",
+    "mean": 3.68,
+    "share": 61.1,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF25",
+    "mean": 3.06,
+    "share": 31.6,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF26",
+    "mean": 2.76,
+    "share": 25.9,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF27",
+    "mean": 3.11,
+    "share": 36.2,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF28",
+    "mean": 3.58,
+    "share": 55.4,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF29",
+    "mean": 3.53,
+    "share": 51.6,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF30",
+    "mean": 2.85,
+    "share": 32.3,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF31",
+    "mean": 3.85,
+    "share": 68.2,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF32",
+    "mean": 3.58,
+    "share": 57.3,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF33",
+    "mean": 3.88,
+    "share": 68.5,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF34",
+    "mean": 3.51,
+    "share": 55.4,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF35",
+    "mean": 3.12,
+    "share": 36.9,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF36",
+    "mean": 3.71,
+    "share": 64.1,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF37",
+    "mean": 3.98,
+    "share": 74.1,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF38",
+    "mean": 3.37,
+    "share": 46.6,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF39",
+    "mean": 3.41,
+    "share": 46.8,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF40",
+    "mean": 3.43,
+    "share": 48.8,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF41",
+    "mean": 3.62,
+    "share": 57.2,
+    "n": 733
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF42",
+    "mean": 3.3,
+    "share": 45.9,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF43",
+    "mean": 3.13,
+    "share": 41.4,
+    "n": 1040
+  },
+  {
+    "country": "Malaysia",
+    "eaf": "EAF44",
+    "mean": 3.72,
+    "share": 62.4,
+    "n": 1040
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF01",
+    "mean": 2.79,
+    "share": 30.5,
+    "n": 550
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF02",
+    "mean": 2.59,
+    "share": 24.9,
+    "n": 550
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF03",
+    "mean": 3.19,
+    "share": 42.7,
+    "n": 550
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF04",
+    "mean": 3.49,
+    "share": 52,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF05",
+    "mean": 3.24,
+    "share": 44.6,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF06",
+    "mean": 3.41,
+    "share": 50.1,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF07",
+    "mean": 3.39,
+    "share": 48.9,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF08",
+    "mean": 3.32,
+    "share": 45.7,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF09",
+    "mean": 3.54,
+    "share": 54.3,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF10",
+    "mean": 3.41,
+    "share": 50.6,
+    "n": 959
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF11",
+    "mean": 3.32,
+    "share": 49.8,
+    "n": 912
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF12",
+    "mean": 3.49,
+    "share": 55.1,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF13",
+    "mean": 3.85,
+    "share": 66.8,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF14",
+    "mean": 3.17,
+    "share": 42,
+    "n": 707
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF15",
+    "mean": 3.3,
+    "share": 45.8,
+    "n": 707
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF16",
+    "mean": 3.46,
+    "share": 51.3,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF17",
+    "mean": 3.53,
+    "share": 55.2,
+    "n": 959
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF18",
+    "mean": 3.37,
+    "share": 50,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF19",
+    "mean": 3.29,
+    "share": 47.1,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF20",
+    "mean": 3.23,
+    "share": 45,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF21",
+    "mean": 3.13,
+    "share": 41.4,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF22",
+    "mean": 3.19,
+    "share": 40.7,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF23",
+    "mean": 3.36,
+    "share": 49.5,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF24",
+    "mean": 3.48,
+    "share": 53.6,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF25",
+    "mean": 2.72,
+    "share": 26.6,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF26",
+    "mean": 2.38,
+    "share": 18.6,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF27",
+    "mean": 2.59,
+    "share": 23.2,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF28",
+    "mean": 3.22,
+    "share": 41.6,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF29",
+    "mean": 3.21,
+    "share": 41.4,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF30",
+    "mean": 3.01,
+    "share": 35.6,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF31",
+    "mean": 3.49,
+    "share": 53.6,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF32",
+    "mean": 3.4,
+    "share": 51.6,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF33",
+    "mean": 3.65,
+    "share": 58.9,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF34",
+    "mean": 2.32,
+    "share": 24,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF35",
+    "mean": 2.9,
+    "share": 32.2,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF36",
+    "mean": 3.38,
+    "share": 49.5,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF37",
+    "mean": 3.56,
+    "share": 57,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF38",
+    "mean": 3.15,
+    "share": 38.8,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF39",
+    "mean": 3.13,
+    "share": 37.5,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF40",
+    "mean": 3.1,
+    "share": 37.5,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF41",
+    "mean": 3.23,
+    "share": 42,
+    "n": 707
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF42",
+    "mean": 3.02,
+    "share": 39.8,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF43",
+    "mean": 3.03,
+    "share": 39.6,
+    "n": 1257
+  },
+  {
+    "country": "Mexico",
+    "eaf": "EAF44",
+    "mean": 3.63,
+    "share": 57.8,
+    "n": 1257
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF01",
+    "mean": 2.08,
+    "share": 15.1,
+    "n": 350
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF02",
+    "mean": 2.43,
+    "share": 22.3,
+    "n": 350
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF03",
+    "mean": 3.16,
+    "share": 46,
+    "n": 350
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF04",
+    "mean": 2.99,
+    "share": 35.2,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF05",
+    "mean": 2.69,
+    "share": 25.4,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF06",
+    "mean": 2.93,
+    "share": 31.2,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF07",
+    "mean": 2.95,
+    "share": 31.1,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF08",
+    "mean": 2.62,
+    "share": 24.3,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF09",
+    "mean": 3.06,
+    "share": 36.5,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF10",
+    "mean": 2.82,
+    "share": 33.3,
+    "n": 658
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF11",
+    "mean": 2.38,
+    "share": 23.5,
+    "n": 762
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF12",
+    "mean": 2.41,
+    "share": 21.2,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF13",
+    "mean": 2.93,
+    "share": 34.9,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF14",
+    "mean": 2.8,
+    "share": 25.4,
+    "n": 690
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF15",
+    "mean": 2.75,
+    "share": 24.6,
+    "n": 690
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF16",
+    "mean": 2.84,
+    "share": 29.9,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF17",
+    "mean": 3.13,
+    "share": 42.6,
+    "n": 658
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF18",
+    "mean": 2.84,
+    "share": 30.8,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF19",
+    "mean": 2.92,
+    "share": 37.2,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF20",
+    "mean": 2.64,
+    "share": 24.1,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF21",
+    "mean": 2.35,
+    "share": 18.7,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF22",
+    "mean": 2.94,
+    "share": 34.4,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF23",
+    "mean": 2.4,
+    "share": 22.6,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF24",
+    "mean": 2.74,
+    "share": 32.1,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF25",
+    "mean": 2.12,
+    "share": 11.9,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF26",
+    "mean": 1.63,
+    "share": 7.7,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF27",
+    "mean": 2.21,
+    "share": 16.3,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF28",
+    "mean": 2.87,
+    "share": 30.5,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF29",
+    "mean": 2.91,
+    "share": 29.3,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF30",
+    "mean": 2.29,
+    "share": 18,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF31",
+    "mean": 3.09,
+    "share": 40.9,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF32",
+    "mean": 2.71,
+    "share": 32.5,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF33",
+    "mean": 2.75,
+    "share": 30.9,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF34",
+    "mean": 1.81,
+    "share": 14.3,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF35",
+    "mean": 2.28,
+    "share": 17.3,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF36",
+    "mean": 2.84,
+    "share": 31.2,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF37",
+    "mean": 3.08,
+    "share": 42.5,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF38",
+    "mean": 2.59,
+    "share": 21.5,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF39",
+    "mean": 2.84,
+    "share": 27.6,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF40",
+    "mean": 2.71,
+    "share": 24.1,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF41",
+    "mean": 2.89,
+    "share": 28.8,
+    "n": 690
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF42",
+    "mean": 2.7,
+    "share": 26.8,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF43",
+    "mean": 2.6,
+    "share": 24.7,
+    "n": 1040
+  },
+  {
+    "country": "Netherlands",
+    "eaf": "EAF44",
+    "mean": 3.06,
+    "share": 37.3,
+    "n": 1040
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF01",
+    "mean": 3.02,
+    "share": 31.8,
+    "n": 484
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF02",
+    "mean": 2.66,
+    "share": 26.4,
+    "n": 484
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF03",
+    "mean": 3.61,
+    "share": 57,
+    "n": 484
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF04",
+    "mean": 3.71,
+    "share": 65.5,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF05",
+    "mean": 3.29,
+    "share": 46.6,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF06",
+    "mean": 3.9,
+    "share": 71.6,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF07",
+    "mean": 3.87,
+    "share": 69,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF08",
+    "mean": 3.45,
+    "share": 53.3,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF09",
+    "mean": 3.81,
+    "share": 67.3,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF10",
+    "mean": 3.79,
+    "share": 67.7,
+    "n": 798
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF11",
+    "mean": 3.27,
+    "share": 46.5,
+    "n": 831
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF12",
+    "mean": 3.63,
+    "share": 62.5,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF13",
+    "mean": 4.09,
+    "share": 77.8,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF14",
+    "mean": 3.41,
+    "share": 50.2,
+    "n": 624
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF15",
+    "mean": 3.52,
+    "share": 52.6,
+    "n": 624
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF16",
+    "mean": 3.75,
+    "share": 64,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF17",
+    "mean": 3.81,
+    "share": 69.3,
+    "n": 798
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF18",
+    "mean": 3.42,
+    "share": 50.9,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF19",
+    "mean": 3.76,
+    "share": 65.6,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF20",
+    "mean": 3.41,
+    "share": 49,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF21",
+    "mean": 3.17,
+    "share": 42.1,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF22",
+    "mean": 3.35,
+    "share": 48.6,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF23",
+    "mean": 3.51,
+    "share": 56.6,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF24",
+    "mean": 3.83,
+    "share": 67.1,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF25",
+    "mean": 3.14,
+    "share": 37.8,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF26",
+    "mean": 2.73,
+    "share": 21.4,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF27",
+    "mean": 3.09,
+    "share": 34.7,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF28",
+    "mean": 3.64,
+    "share": 59.9,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF29",
+    "mean": 3.56,
+    "share": 55.9,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF30",
+    "mean": 3.03,
+    "share": 37.4,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF31",
+    "mean": 3.41,
+    "share": 52.9,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF32",
+    "mean": 3.78,
+    "share": 64.8,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF33",
+    "mean": 3.81,
+    "share": 66,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF34",
+    "mean": 2.99,
+    "share": 38.5,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF35",
+    "mean": 3.26,
+    "share": 42.9,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF36",
+    "mean": 3.7,
+    "share": 63.1,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF37",
+    "mean": 4.05,
+    "share": 77.9,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF38",
+    "mean": 3.3,
+    "share": 42,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF39",
+    "mean": 3.38,
+    "share": 45.3,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF40",
+    "mean": 3.32,
+    "share": 45.8,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF41",
+    "mean": 3.69,
+    "share": 62.2,
+    "n": 624
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF42",
+    "mean": 3.64,
+    "share": 58.7,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF43",
+    "mean": 3.41,
+    "share": 52.6,
+    "n": 1108
+  },
+  {
+    "country": "Philippines",
+    "eaf": "EAF44",
+    "mean": 3.81,
+    "share": 64.6,
+    "n": 1108
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF01",
+    "mean": 2.47,
+    "share": 17.5,
+    "n": 576
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF02",
+    "mean": 2.61,
+    "share": 23.7,
+    "n": 578
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF03",
+    "mean": 3.62,
+    "share": 59,
+    "n": 578
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF04",
+    "mean": 3.37,
+    "share": 51.1,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF05",
+    "mean": 3.2,
+    "share": 41.6,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF06",
+    "mean": 3.26,
+    "share": 44.7,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF07",
+    "mean": 3.29,
+    "share": 47.1,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF08",
+    "mean": 3.18,
+    "share": 44.5,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF09",
+    "mean": 3.37,
+    "share": 50.7,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF10",
+    "mean": 3.34,
+    "share": 52.6,
+    "n": 821
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF11",
+    "mean": 2.92,
+    "share": 35.6,
+    "n": 784
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF12",
+    "mean": 3.05,
+    "share": 41.7,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF13",
+    "mean": 3.69,
+    "share": 64,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF14",
+    "mean": 3.09,
+    "share": 36.2,
+    "n": 536
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF15",
+    "mean": 3.14,
+    "share": 38.8,
+    "n": 536
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF16",
+    "mean": 3.34,
+    "share": 46.9,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF17",
+    "mean": 3.23,
+    "share": 49,
+    "n": 821
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF18",
+    "mean": 3.12,
+    "share": 42,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF19",
+    "mean": 3.29,
+    "share": 50.7,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF20",
+    "mean": 3.18,
+    "share": 40.5,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF21",
+    "mean": 3.04,
+    "share": 34.6,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF22",
+    "mean": 3.22,
+    "share": 42.9,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF23",
+    "mean": 3.16,
+    "share": 43.9,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF24",
+    "mean": 3.05,
+    "share": 40.5,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF25",
+    "mean": 2.61,
+    "share": 20.4,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF26",
+    "mean": 2.09,
+    "share": 11.6,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF27",
+    "mean": 2.64,
+    "share": 22.7,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF28",
+    "mean": 3.25,
+    "share": 44.7,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF29",
+    "mean": 3.29,
+    "share": 45.9,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF30",
+    "mean": 2.6,
+    "share": 26.5,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF31",
+    "mean": 3.44,
+    "share": 52.8,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF32",
+    "mean": 3.19,
+    "share": 46.9,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF33",
+    "mean": 3.43,
+    "share": 54.3,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF34",
+    "mean": 2.19,
+    "share": 20,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF35",
+    "mean": 2.58,
+    "share": 21.2,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF36",
+    "mean": 3.3,
+    "share": 47.6,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF37",
+    "mean": 3.78,
+    "share": 68.4,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF38",
+    "mean": 3.04,
+    "share": 34.6,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF39",
+    "mean": 3.12,
+    "share": 35.2,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF40",
+    "mean": 3.2,
+    "share": 42.2,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF41",
+    "mean": 3.21,
+    "share": 40.7,
+    "n": 536
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF42",
+    "mean": 2.92,
+    "share": 37,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF43",
+    "mean": 2.74,
+    "share": 31.1,
+    "n": 1114
+  },
+  {
+    "country": "Poland",
+    "eaf": "EAF44",
+    "mean": 3.46,
+    "share": 52.3,
+    "n": 1114
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF01",
+    "mean": 2.83,
+    "share": 30.5,
+    "n": 351
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF02",
+    "mean": 2.73,
+    "share": 31.1,
+    "n": 351
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF03",
+    "mean": 3.45,
+    "share": 55.6,
+    "n": 351
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF04",
+    "mean": 3.54,
+    "share": 58.7,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF05",
+    "mean": 3.2,
+    "share": 44.9,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF06",
+    "mean": 3.7,
+    "share": 62.7,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF07",
+    "mean": 3.69,
+    "share": 61.9,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF08",
+    "mean": 3.42,
+    "share": 52.6,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF09",
+    "mean": 3.88,
+    "share": 69.9,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF10",
+    "mean": 3.67,
+    "share": 64.5,
+    "n": 819
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF11",
+    "mean": 3.75,
+    "share": 66.3,
+    "n": 763
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF12",
+    "mean": 3.55,
+    "share": 59.3,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF13",
+    "mean": 3.85,
+    "share": 71.8,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF14",
+    "mean": 3.49,
+    "share": 55.2,
+    "n": 708
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF15",
+    "mean": 3.55,
+    "share": 56.6,
+    "n": 708
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF16",
+    "mean": 3.78,
+    "share": 67.8,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF17",
+    "mean": 3.77,
+    "share": 66.8,
+    "n": 819
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF18",
+    "mean": 3.5,
+    "share": 55.6,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF19",
+    "mean": 3.74,
+    "share": 65.6,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF20",
+    "mean": 3.42,
+    "share": 51,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF21",
+    "mean": 3.14,
+    "share": 44.6,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF22",
+    "mean": 3.24,
+    "share": 45.2,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF23",
+    "mean": 3.58,
+    "share": 58.1,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF24",
+    "mean": 3.97,
+    "share": 73.5,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF25",
+    "mean": 2.92,
+    "share": 33.7,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF26",
+    "mean": 2.45,
+    "share": 22,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF27",
+    "mean": 2.76,
+    "share": 28.8,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF28",
+    "mean": 3.53,
+    "share": 56.3,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF29",
+    "mean": 3.4,
+    "share": 50,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF30",
+    "mean": 3.01,
+    "share": 40.2,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF31",
+    "mean": 3.8,
+    "share": 66.9,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF32",
+    "mean": 3.77,
+    "share": 66.8,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF33",
+    "mean": 3.81,
+    "share": 67.3,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF34",
+    "mean": 2.89,
+    "share": 41.3,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF35",
+    "mean": 3.11,
+    "share": 40.7,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF36",
+    "mean": 3.56,
+    "share": 59.3,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF37",
+    "mean": 3.88,
+    "share": 71,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF38",
+    "mean": 3.26,
+    "share": 45.5,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF39",
+    "mean": 3.37,
+    "share": 47.8,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF40",
+    "mean": 3.39,
+    "share": 50,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF41",
+    "mean": 3.73,
+    "share": 63.3,
+    "n": 708
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF42",
+    "mean": 3.39,
+    "share": 53.4,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF43",
+    "mean": 3.19,
+    "share": 46.7,
+    "n": 1059
+  },
+  {
+    "country": "South Africa",
+    "eaf": "EAF44",
+    "mean": 3.9,
+    "share": 68.7,
+    "n": 1059
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF01",
+    "mean": 2.81,
+    "share": 29.5,
+    "n": 200
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF02",
+    "mean": 2.5,
+    "share": 17.5,
+    "n": 200
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF03",
+    "mean": 3.37,
+    "share": 49,
+    "n": 200
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF04",
+    "mean": 3.33,
+    "share": 46.3,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF05",
+    "mean": 2.98,
+    "share": 29.7,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF06",
+    "mean": 3.31,
+    "share": 42.7,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF07",
+    "mean": 3.34,
+    "share": 45.5,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF08",
+    "mean": 2.93,
+    "share": 26.7,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF09",
+    "mean": 3.37,
+    "share": 47,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF10",
+    "mean": 3.41,
+    "share": 48.9,
+    "n": 681
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF11",
+    "mean": 3.03,
+    "share": 35.2,
+    "n": 727
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF12",
+    "mean": 2.92,
+    "share": 28.7,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF13",
+    "mean": 3.54,
+    "share": 55.3,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF14",
+    "mean": 2.77,
+    "share": 25.5,
+    "n": 834
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF15",
+    "mean": 2.98,
+    "share": 29.4,
+    "n": 834
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF16",
+    "mean": 3.31,
+    "share": 44.1,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF17",
+    "mean": 3.5,
+    "share": 53.7,
+    "n": 681
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF18",
+    "mean": 2.98,
+    "share": 31.4,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF19",
+    "mean": 3.12,
+    "share": 40.3,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF20",
+    "mean": 2.99,
+    "share": 30.7,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF21",
+    "mean": 2.71,
+    "share": 23.1,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF22",
+    "mean": 3.26,
+    "share": 40.6,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF23",
+    "mean": 2.96,
+    "share": 33.4,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF24",
+    "mean": 2.95,
+    "share": 31.5,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF25",
+    "mean": 2.57,
+    "share": 16.9,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF26",
+    "mean": 2.13,
+    "share": 12.3,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF27",
+    "mean": 2.36,
+    "share": 13.3,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF28",
+    "mean": 3.26,
+    "share": 40.8,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF29",
+    "mean": 3.16,
+    "share": 35.2,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF30",
+    "mean": 2.75,
+    "share": 23.9,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF31",
+    "mean": 3.59,
+    "share": 57.4,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF32",
+    "mean": 2.96,
+    "share": 33.8,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF33",
+    "mean": 2.99,
+    "share": 36,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF34",
+    "mean": 1.94,
+    "share": 13.4,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF35",
+    "mean": 2.72,
+    "share": 25,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF36",
+    "mean": 2.85,
+    "share": 29.2,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF37",
+    "mean": 3.3,
+    "share": 43.7,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF38",
+    "mean": 2.74,
+    "share": 21,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF39",
+    "mean": 2.84,
+    "share": 24.3,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF40",
+    "mean": 2.78,
+    "share": 23.4,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF41",
+    "mean": 3.09,
+    "share": 33.1,
+    "n": 834
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF42",
+    "mean": 2.85,
+    "share": 29,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF43",
+    "mean": 2.42,
+    "share": 18.6,
+    "n": 1034
+  },
+  {
+    "country": "South Korea",
+    "eaf": "EAF44",
+    "mean": 3.11,
+    "share": 36,
+    "n": 1034
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF01",
+    "mean": 2.55,
+    "share": 24.1,
+    "n": 323
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF02",
+    "mean": 2.45,
+    "share": 18.2,
+    "n": 324
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF03",
+    "mean": 3.17,
+    "share": 40.7,
+    "n": 324
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF04",
+    "mean": 3.25,
+    "share": 42.3,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF05",
+    "mean": 2.97,
+    "share": 34,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF06",
+    "mean": 3.12,
+    "share": 36.5,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF07",
+    "mean": 3.14,
+    "share": 37.2,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF08",
+    "mean": 3.03,
+    "share": 35.2,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF09",
+    "mean": 3.16,
+    "share": 38.7,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF10",
+    "mean": 3,
+    "share": 38.2,
+    "n": 731
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF11",
+    "mean": 2.72,
+    "share": 30.6,
+    "n": 863
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF12",
+    "mean": 2.96,
+    "share": 35.2,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF13",
+    "mean": 3.34,
+    "share": 46.4,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF14",
+    "mean": 2.72,
+    "share": 24.1,
+    "n": 715
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF15",
+    "mean": 2.91,
+    "share": 29.1,
+    "n": 715
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF16",
+    "mean": 3.04,
+    "share": 33.7,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF17",
+    "mean": 3.2,
+    "share": 44.9,
+    "n": 731
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF18",
+    "mean": 2.98,
+    "share": 34.9,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF19",
+    "mean": 2.87,
+    "share": 31.4,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF20",
+    "mean": 2.74,
+    "share": 26.9,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF21",
+    "mean": 2.54,
+    "share": 21.1,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF22",
+    "mean": 2.93,
+    "share": 32.3,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF23",
+    "mean": 3.01,
+    "share": 36.4,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF24",
+    "mean": 3.1,
+    "share": 40.7,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF25",
+    "mean": 2.23,
+    "share": 14.5,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF26",
+    "mean": 1.71,
+    "share": 7.1,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF27",
+    "mean": 2.31,
+    "share": 14.8,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF28",
+    "mean": 2.95,
+    "share": 30.5,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF29",
+    "mean": 2.99,
+    "share": 30.4,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF30",
+    "mean": 2.53,
+    "share": 22.9,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF31",
+    "mean": 3.21,
+    "share": 42.9,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF32",
+    "mean": 2.9,
+    "share": 35.4,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF33",
+    "mean": 3.09,
+    "share": 38.6,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF34",
+    "mean": 1.83,
+    "share": 12.9,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF35",
+    "mean": 2.31,
+    "share": 15.9,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF36",
+    "mean": 3,
+    "share": 35.4,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF37",
+    "mean": 3.09,
+    "share": 39.2,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF38",
+    "mean": 2.62,
+    "share": 21.8,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF39",
+    "mean": 2.67,
+    "share": 21.7,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF40",
+    "mean": 2.81,
+    "share": 26.7,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF41",
+    "mean": 2.88,
+    "share": 27.7,
+    "n": 715
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF42",
+    "mean": 2.66,
+    "share": 28,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF43",
+    "mean": 2.5,
+    "share": 22.8,
+    "n": 1039
+  },
+  {
+    "country": "Spain",
+    "eaf": "EAF44",
+    "mean": 3.22,
+    "share": 40.3,
+    "n": 1039
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF01",
+    "mean": 2.48,
+    "share": 20.2,
+    "n": 228
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF02",
+    "mean": 2.82,
+    "share": 29.4,
+    "n": 228
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF03",
+    "mean": 3.43,
+    "share": 49.6,
+    "n": 228
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF04",
+    "mean": 3.27,
+    "share": 44.3,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF05",
+    "mean": 2.95,
+    "share": 32.7,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF06",
+    "mean": 3.1,
+    "share": 36.7,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF07",
+    "mean": 3.12,
+    "share": 35.9,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF08",
+    "mean": 2.93,
+    "share": 29.8,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF09",
+    "mean": 3.18,
+    "share": 38.7,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF10",
+    "mean": 2.88,
+    "share": 34.2,
+    "n": 652
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF11",
+    "mean": 2.69,
+    "share": 28.5,
+    "n": 666
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF12",
+    "mean": 2.61,
+    "share": 25.4,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF13",
+    "mean": 3.19,
+    "share": 42.2,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF14",
+    "mean": 2.86,
+    "share": 26.3,
+    "n": 814
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF15",
+    "mean": 2.85,
+    "share": 26.2,
+    "n": 814
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF16",
+    "mean": 3.06,
+    "share": 34.6,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF17",
+    "mean": 3.34,
+    "share": 49.2,
+    "n": 652
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF18",
+    "mean": 3,
+    "share": 36.9,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF19",
+    "mean": 3.11,
+    "share": 40.1,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF20",
+    "mean": 2.8,
+    "share": 27.3,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF21",
+    "mean": 2.52,
+    "share": 20.8,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF22",
+    "mean": 2.93,
+    "share": 29.8,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF23",
+    "mean": 2.61,
+    "share": 26.3,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF24",
+    "mean": 2.8,
+    "share": 32.9,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF25",
+    "mean": 2.23,
+    "share": 12.7,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF26",
+    "mean": 1.72,
+    "share": 8.5,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF27",
+    "mean": 2.6,
+    "share": 22,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF28",
+    "mean": 3.01,
+    "share": 31.7,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF29",
+    "mean": 2.97,
+    "share": 28.3,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF30",
+    "mean": 2.25,
+    "share": 15.4,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF31",
+    "mean": 3.12,
+    "share": 38.9,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF32",
+    "mean": 2.84,
+    "share": 33.7,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF33",
+    "mean": 2.97,
+    "share": 37.4,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF34",
+    "mean": 1.77,
+    "share": 11.4,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF35",
+    "mean": 2.29,
+    "share": 15.5,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF36",
+    "mean": 2.84,
+    "share": 32.2,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF37",
+    "mean": 3.42,
+    "share": 50.9,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF38",
+    "mean": 2.65,
+    "share": 20.2,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF39",
+    "mean": 2.82,
+    "share": 24.5,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF40",
+    "mean": 2.81,
+    "share": 25.9,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF41",
+    "mean": 2.87,
+    "share": 25.7,
+    "n": 814
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF42",
+    "mean": 2.99,
+    "share": 34.7,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF43",
+    "mean": 2.78,
+    "share": 29.2,
+    "n": 1042
+  },
+  {
+    "country": "Sweden",
+    "eaf": "EAF44",
+    "mean": 3.11,
+    "share": 38,
+    "n": 1042
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF01",
+    "mean": 2.51,
+    "share": 23,
+    "n": 344
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF02",
+    "mean": 3.48,
+    "share": 53.8,
+    "n": 344
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF03",
+    "mean": 3.34,
+    "share": 52,
+    "n": 344
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF04",
+    "mean": 3.57,
+    "share": 60.7,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF05",
+    "mean": 3.19,
+    "share": 44.4,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF06",
+    "mean": 3.7,
+    "share": 65.1,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF07",
+    "mean": 3.69,
+    "share": 65.3,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF08",
+    "mean": 3.37,
+    "share": 51,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF09",
+    "mean": 3.49,
+    "share": 56.2,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF10",
+    "mean": 3.67,
+    "share": 62.8,
+    "n": 809
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF11",
+    "mean": 3.08,
+    "share": 42.6,
+    "n": 848
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF12",
+    "mean": 3.34,
+    "share": 51.6,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF13",
+    "mean": 3.65,
+    "share": 64.5,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF14",
+    "mean": 3.52,
+    "share": 56.3,
+    "n": 911
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF15",
+    "mean": 3.41,
+    "share": 50.5,
+    "n": 911
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF16",
+    "mean": 3.55,
+    "share": 57.1,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF17",
+    "mean": 3.27,
+    "share": 47.6,
+    "n": 809
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF18",
+    "mean": 3.57,
+    "share": 59.7,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF19",
+    "mean": 3.43,
+    "share": 53.6,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF20",
+    "mean": 3.55,
+    "share": 57.7,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF21",
+    "mean": 3.3,
+    "share": 46,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF22",
+    "mean": 3.3,
+    "share": 48.6,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF23",
+    "mean": 2.96,
+    "share": 37.3,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF24",
+    "mean": 3.35,
+    "share": 53.6,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF25",
+    "mean": 2.75,
+    "share": 25.5,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF26",
+    "mean": 2.43,
+    "share": 18.2,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF27",
+    "mean": 2.77,
+    "share": 27.1,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF28",
+    "mean": 3.5,
+    "share": 55.5,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF29",
+    "mean": 3.46,
+    "share": 52.6,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF30",
+    "mean": 2.93,
+    "share": 36.9,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF31",
+    "mean": 3.7,
+    "share": 64.1,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF32",
+    "mean": 3.5,
+    "share": 59.1,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF33",
+    "mean": 3.65,
+    "share": 61.6,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF34",
+    "mean": 2.79,
+    "share": 36,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF35",
+    "mean": 3.08,
+    "share": 40.9,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF36",
+    "mean": 3.42,
+    "share": 52.7,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF37",
+    "mean": 3.82,
+    "share": 68.4,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF38",
+    "mean": 3.14,
+    "share": 39.7,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF39",
+    "mean": 3.31,
+    "share": 46.6,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF40",
+    "mean": 3.37,
+    "share": 48.5,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF41",
+    "mean": 3.68,
+    "share": 62.3,
+    "n": 911
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF42",
+    "mean": 3.11,
+    "share": 44,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF43",
+    "mean": 3.08,
+    "share": 43,
+    "n": 1255
+  },
+  {
+    "country": "Türkiye",
+    "eaf": "EAF44",
+    "mean": 3.46,
+    "share": 52.6,
+    "n": 1255
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF01",
+    "mean": 2.05,
+    "share": 12.9,
+    "n": 326
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF02",
+    "mean": 2.43,
+    "share": 20.2,
+    "n": 327
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF03",
+    "mean": 3.12,
+    "share": 43.4,
+    "n": 327
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF04",
+    "mean": 3.25,
+    "share": 45,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF05",
+    "mean": 2.87,
+    "share": 32.7,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF06",
+    "mean": 3.28,
+    "share": 46.5,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF07",
+    "mean": 3.31,
+    "share": 46.2,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF08",
+    "mean": 2.93,
+    "share": 35,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF09",
+    "mean": 3.47,
+    "share": 53.4,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF10",
+    "mean": 3.03,
+    "share": 43.9,
+    "n": 774
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF11",
+    "mean": 2.87,
+    "share": 38,
+    "n": 906
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF12",
+    "mean": 2.71,
+    "share": 34.3,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF13",
+    "mean": 3.19,
+    "share": 44.5,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF14",
+    "mean": 3.04,
+    "share": 37.8,
+    "n": 800
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF15",
+    "mean": 3.07,
+    "share": 39.6,
+    "n": 800
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF16",
+    "mean": 3.18,
+    "share": 44.7,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF17",
+    "mean": 3.5,
+    "share": 57,
+    "n": 774
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF18",
+    "mean": 3.07,
+    "share": 41.6,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF19",
+    "mean": 3.08,
+    "share": 41.9,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF20",
+    "mean": 3.1,
+    "share": 39.8,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF21",
+    "mean": 2.71,
+    "share": 30,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF22",
+    "mean": 2.82,
+    "share": 31.9,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF23",
+    "mean": 2.88,
+    "share": 33.7,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF24",
+    "mean": 3.24,
+    "share": 50.7,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF25",
+    "mean": 2.45,
+    "share": 20.5,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF26",
+    "mean": 1.94,
+    "share": 12.3,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF27",
+    "mean": 2.45,
+    "share": 20.7,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF28",
+    "mean": 3.19,
+    "share": 42.9,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF29",
+    "mean": 3.22,
+    "share": 42.9,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF30",
+    "mean": 2.53,
+    "share": 24.4,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF31",
+    "mean": 3.13,
+    "share": 42.4,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF32",
+    "mean": 3.11,
+    "share": 44.5,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF33",
+    "mean": 3.06,
+    "share": 41.9,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF34",
+    "mean": 2.01,
+    "share": 18.2,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF35",
+    "mean": 2.49,
+    "share": 23,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF36",
+    "mean": 3.06,
+    "share": 39.1,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF37",
+    "mean": 3.45,
+    "share": 54.3,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF38",
+    "mean": 2.85,
+    "share": 30.3,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF39",
+    "mean": 2.98,
+    "share": 33.5,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF40",
+    "mean": 2.99,
+    "share": 34.6,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF41",
+    "mean": 3.22,
+    "share": 44.2,
+    "n": 800
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF42",
+    "mean": 2.87,
+    "share": 32.9,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF43",
+    "mean": 2.7,
+    "share": 30.4,
+    "n": 1127
+  },
+  {
+    "country": "United Kingdom",
+    "eaf": "EAF44",
+    "mean": 3.38,
+    "share": 48.2,
+    "n": 1127
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF01",
+    "mean": 2.39,
+    "share": 20.2,
+    "n": 337
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF02",
+    "mean": 2.7,
+    "share": 29.9,
+    "n": 338
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF03",
+    "mean": 3.54,
+    "share": 60.4,
+    "n": 338
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF04",
+    "mean": 3.23,
+    "share": 45.2,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF05",
+    "mean": 2.84,
+    "share": 31.6,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF06",
+    "mean": 3.18,
+    "share": 42,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF07",
+    "mean": 3.18,
+    "share": 39.8,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF08",
+    "mean": 2.92,
+    "share": 36.7,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF09",
+    "mean": 3.39,
+    "share": 50.1,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF10",
+    "mean": 3.17,
+    "share": 46.3,
+    "n": 587
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF11",
+    "mean": 2.77,
+    "share": 33.3,
+    "n": 778
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF12",
+    "mean": 2.58,
+    "share": 30.7,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF13",
+    "mean": 3.3,
+    "share": 47.8,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF14",
+    "mean": 2.9,
+    "share": 33.4,
+    "n": 745
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF15",
+    "mean": 2.92,
+    "share": 32.9,
+    "n": 745
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF16",
+    "mean": 3.23,
+    "share": 46.3,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF17",
+    "mean": 3.57,
+    "share": 60.6,
+    "n": 587
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF18",
+    "mean": 3.06,
+    "share": 40.8,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF19",
+    "mean": 3.17,
+    "share": 45.4,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF20",
+    "mean": 2.97,
+    "share": 36.1,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF21",
+    "mean": 2.52,
+    "share": 24.8,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF22",
+    "mean": 2.93,
+    "share": 37.5,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF23",
+    "mean": 2.86,
+    "share": 37.5,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF24",
+    "mean": 3.37,
+    "share": 54.8,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF25",
+    "mean": 2.23,
+    "share": 16.7,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF26",
+    "mean": 1.79,
+    "share": 12.8,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF27",
+    "mean": 2.33,
+    "share": 19.1,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF28",
+    "mean": 3.15,
+    "share": 42.2,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF29",
+    "mean": 3.21,
+    "share": 41,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF30",
+    "mean": 2.46,
+    "share": 23.3,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF31",
+    "mean": 3.23,
+    "share": 48,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF32",
+    "mean": 2.99,
+    "share": 43.2,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF33",
+    "mean": 2.96,
+    "share": 41.1,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF34",
+    "mean": 2.26,
+    "share": 26,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF35",
+    "mean": 2.51,
+    "share": 23.4,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF36",
+    "mean": 2.99,
+    "share": 38.2,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF37",
+    "mean": 3.64,
+    "share": 61.8,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF38",
+    "mean": 2.74,
+    "share": 28.4,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF39",
+    "mean": 2.9,
+    "share": 33.4,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF40",
+    "mean": 2.98,
+    "share": 35.8,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF41",
+    "mean": 3.15,
+    "share": 40.4,
+    "n": 745
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF42",
+    "mean": 2.72,
+    "share": 31.6,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF43",
+    "mean": 2.51,
+    "share": 26.2,
+    "n": 1083
+  },
+  {
+    "country": "United States",
+    "eaf": "EAF44",
+    "mean": 3.13,
+    "share": 42.8,
+    "n": 1083
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF01",
+    "mean": 2.62,
+    "share": 26.5,
+    "n": 245
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF02",
+    "mean": 2.79,
+    "share": 26,
+    "n": 246
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF03",
+    "mean": 2.91,
+    "share": 35,
+    "n": 246
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF04",
+    "mean": 3.6,
+    "share": 60.9,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF05",
+    "mean": 3.31,
+    "share": 49.6,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF06",
+    "mean": 3.69,
+    "share": 64.3,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF07",
+    "mean": 3.64,
+    "share": 61.3,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF08",
+    "mean": 3.39,
+    "share": 52.5,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF09",
+    "mean": 3.79,
+    "share": 68.4,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF10",
+    "mean": 3.74,
+    "share": 64.9,
+    "n": 942
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF11",
+    "mean": 3.33,
+    "share": 51.3,
+    "n": 947
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF12",
+    "mean": 3.61,
+    "share": 61.8,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF13",
+    "mean": 3.88,
+    "share": 72.9,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF14",
+    "mean": 3.6,
+    "share": 59.8,
+    "n": 826
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF15",
+    "mean": 3.7,
+    "share": 62.2,
+    "n": 826
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF16",
+    "mean": 3.68,
+    "share": 62,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF17",
+    "mean": 3.6,
+    "share": 58.6,
+    "n": 942
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF18",
+    "mean": 3.5,
+    "share": 55,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF19",
+    "mean": 3.51,
+    "share": 56.4,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF20",
+    "mean": 3.42,
+    "share": 51.2,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF21",
+    "mean": 3.3,
+    "share": 48.4,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF22",
+    "mean": 3.76,
+    "share": 66,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF23",
+    "mean": 3.57,
+    "share": 58.8,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF24",
+    "mean": 3.66,
+    "share": 64.4,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF25",
+    "mean": 3.21,
+    "share": 40.4,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF26",
+    "mean": 2.86,
+    "share": 30.6,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF27",
+    "mean": 3.23,
+    "share": 41.9,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF28",
+    "mean": 3.67,
+    "share": 60.4,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF29",
+    "mean": 3.61,
+    "share": 59,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF30",
+    "mean": 3.32,
+    "share": 49.2,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF31",
+    "mean": 4.07,
+    "share": 78.9,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF32",
+    "mean": 3.63,
+    "share": 61.4,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF33",
+    "mean": 3.95,
+    "share": 72.1,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF34",
+    "mean": 2.73,
+    "share": 30.3,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF35",
+    "mean": 3.44,
+    "share": 52.3,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF36",
+    "mean": 3.67,
+    "share": 63.2,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF37",
+    "mean": 3.76,
+    "share": 63.2,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF38",
+    "mean": 3.55,
+    "share": 55.4,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF39",
+    "mean": 3.52,
+    "share": 56,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF40",
+    "mean": 3.55,
+    "share": 55.2,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF41",
+    "mean": 3.72,
+    "share": 62.5,
+    "n": 826
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF42",
+    "mean": 3.37,
+    "share": 50.7,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF43",
+    "mean": 3.22,
+    "share": 47.1,
+    "n": 1072
+  },
+  {
+    "country": "Vietnam",
+    "eaf": "EAF44",
+    "mean": 3.87,
+    "share": 70.3,
+    "n": 1072
+  }
+]

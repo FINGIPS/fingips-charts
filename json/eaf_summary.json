@@ -1,0 +1,442 @@
+[
+  {
+    "eaf": "EAF37",
+    "mean": 3.59,
+    "share": 58.7,
+    "n": 28504,
+    "share_min": 39.2,
+    "country_min": "Spain",
+    "share_max": 77.9,
+    "country_max": "Philippines"
+  },
+  {
+    "eaf": "EAF13",
+    "mean": 3.52,
+    "share": 55.8,
+    "n": 28504,
+    "share_min": 34.9,
+    "country_min": "Netherlands",
+    "share_max": 77.8,
+    "country_max": "Philippines"
+  },
+  {
+    "eaf": "EAF17",
+    "mean": 3.41,
+    "share": 52.7,
+    "n": 19984,
+    "share_min": 36.3,
+    "country_min": "Finland",
+    "share_max": 69.3,
+    "country_max": "Philippines"
+  },
+  {
+    "eaf": "EAF31",
+    "mean": 3.41,
+    "share": 51.9,
+    "n": 28504,
+    "share_min": 30.4,
+    "country_min": "Finland",
+    "share_max": 78.9,
+    "country_max": "Vietnam"
+  },
+  {
+    "eaf": "EAF09",
+    "mean": 3.43,
+    "share": 51.6,
+    "n": 28504,
+    "share_min": 32.7,
+    "country_min": "Finland",
+    "share_max": 69.9,
+    "country_max": "South Africa"
+  },
+  {
+    "eaf": "EAF44",
+    "mean": 3.44,
+    "share": 51.1,
+    "n": 28504,
+    "share_min": 36,
+    "country_min": "South Korea",
+    "share_max": 70.3,
+    "country_max": "Vietnam"
+  },
+  {
+    "eaf": "EAF04",
+    "mean": 3.38,
+    "share": 50.2,
+    "n": 28504,
+    "share_min": 35.2,
+    "country_min": "Netherlands",
+    "share_max": 65.5,
+    "country_max": "Philippines"
+  },
+  {
+    "eaf": "EAF10",
+    "mean": 3.31,
+    "share": 49.7,
+    "n": 19984,
+    "share_min": 31.4,
+    "country_min": "Germany",
+    "share_max": 69.4,
+    "country_max": "Malaysia"
+  },
+  {
+    "eaf": "EAF03",
+    "mean": 3.36,
+    "share": 49.6,
+    "n": 8912,
+    "share_min": 35,
+    "country_min": "Vietnam",
+    "share_max": 60.4,
+    "country_max": "United States"
+  },
+  {
+    "eaf": "EAF24",
+    "mean": 3.27,
+    "share": 49.2,
+    "n": 28504,
+    "share_min": 24.9,
+    "country_min": "Japan",
+    "share_max": 73.5,
+    "country_max": "South Africa"
+  },
+  {
+    "eaf": "EAF06",
+    "mean": 3.36,
+    "share": 48.4,
+    "n": 28504,
+    "share_min": 29.4,
+    "country_min": "Finland",
+    "share_max": 71.6,
+    "country_max": "Philippines"
+  },
+  {
+    "eaf": "EAF33",
+    "mean": 3.28,
+    "share": 48.1,
+    "n": 28504,
+    "share_min": 28.5,
+    "country_min": "Finland",
+    "share_max": 72.1,
+    "country_max": "Vietnam"
+  },
+  {
+    "eaf": "EAF07",
+    "mean": 3.36,
+    "share": 47.9,
+    "n": 28504,
+    "share_min": 29.5,
+    "country_min": "Finland",
+    "share_max": 69,
+    "country_max": "Philippines"
+  },
+  {
+    "eaf": "EAF16",
+    "mean": 3.32,
+    "share": 47.1,
+    "n": 28504,
+    "share_min": 29.9,
+    "country_min": "Netherlands",
+    "share_max": 67.8,
+    "country_max": "South Africa"
+  },
+  {
+    "eaf": "EAF32",
+    "mean": 3.23,
+    "share": 47.1,
+    "n": 28504,
+    "share_min": 31.6,
+    "country_min": "Finland",
+    "share_max": 66.8,
+    "country_max": "South Africa"
+  },
+  {
+    "eaf": "EAF19",
+    "mean": 3.25,
+    "share": 46.5,
+    "n": 28504,
+    "share_min": 28.6,
+    "country_min": "Japan",
+    "share_max": 65.6,
+    "country_max": "Philippines"
+  },
+  {
+    "eaf": "EAF36",
+    "mean": 3.22,
+    "share": 45.1,
+    "n": 28504,
+    "share_min": 24.6,
+    "country_min": "Japan",
+    "share_max": 64.1,
+    "country_max": "Malaysia"
+  },
+  {
+    "eaf": "EAF28",
+    "mean": 3.28,
+    "share": 44.9,
+    "n": 28504,
+    "share_min": 28.6,
+    "country_min": "Finland",
+    "share_max": 64.1,
+    "country_max": "India"
+  },
+  {
+    "eaf": "EAF18",
+    "mean": 3.22,
+    "share": 44.4,
+    "n": 28504,
+    "share_min": 30.8,
+    "country_min": "Netherlands",
+    "share_max": 59.7,
+    "country_max": "Türkiye"
+  },
+  {
+    "eaf": "EAF41",
+    "mean": 3.25,
+    "share": 42.7,
+    "n": 19592,
+    "share_min": 24.7,
+    "country_min": "France",
+    "share_max": 69.4,
+    "country_max": "Indonesia"
+  },
+  {
+    "eaf": "EAF29",
+    "mean": 3.25,
+    "share": 42.3,
+    "n": 28504,
+    "share_min": 25.1,
+    "country_min": "Finland",
+    "share_max": 59,
+    "country_max": "Vietnam"
+  },
+  {
+    "eaf": "EAF12",
+    "mean": 3.06,
+    "share": 41.5,
+    "n": 28504,
+    "share_min": 19.3,
+    "country_min": "Finland",
+    "share_max": 62.5,
+    "country_max": "Philippines"
+  },
+  {
+    "eaf": "EAF22",
+    "mean": 3.16,
+    "share": 41.5,
+    "n": 28504,
+    "share_min": 29.8,
+    "country_min": "Sweden",
+    "share_max": 66,
+    "country_max": "Vietnam"
+  },
+  {
+    "eaf": "EAF23",
+    "mean": 3.08,
+    "share": 40.7,
+    "n": 28504,
+    "share_min": 22.6,
+    "country_min": "Netherlands",
+    "share_max": 58.8,
+    "country_max": "Vietnam"
+  },
+  {
+    "eaf": "EAF15",
+    "mean": 3.14,
+    "share": 39.4,
+    "n": 19592,
+    "share_min": 19.2,
+    "country_min": "Japan",
+    "share_max": 62.2,
+    "country_max": "Vietnam"
+  },
+  {
+    "eaf": "EAF08",
+    "mean": 3.09,
+    "share": 39.1,
+    "n": 28504,
+    "share_min": 18.7,
+    "country_min": "Finland",
+    "share_max": 53.3,
+    "country_max": "Philippines"
+  },
+  {
+    "eaf": "EAF42",
+    "mean": 3.04,
+    "share": 38.9,
+    "n": 28504,
+    "share_min": 26.8,
+    "country_min": "Netherlands",
+    "share_max": 58.7,
+    "country_max": "Philippines"
+  },
+  {
+    "eaf": "EAF20",
+    "mean": 3.1,
+    "share": 38.5,
+    "n": 28504,
+    "share_min": 22.8,
+    "country_min": "Finland",
+    "share_max": 57.7,
+    "country_max": "Türkiye"
+  },
+  {
+    "eaf": "EAF11",
+    "mean": 2.98,
+    "share": 38.4,
+    "n": 21412,
+    "share_min": 23.4,
+    "country_min": "Japan",
+    "share_max": 66.3,
+    "country_max": "South Africa"
+  },
+  {
+    "eaf": "EAF14",
+    "mean": 3.1,
+    "share": 38.4,
+    "n": 19592,
+    "share_min": 20.2,
+    "country_min": "France",
+    "share_max": 60.5,
+    "country_max": "India"
+  },
+  {
+    "eaf": "EAF05",
+    "mean": 3.08,
+    "share": 37.9,
+    "n": 28504,
+    "share_min": 25.2,
+    "country_min": "Finland",
+    "share_max": 51.7,
+    "country_max": "Malaysia"
+  },
+  {
+    "eaf": "EAF40",
+    "mean": 3.08,
+    "share": 36.9,
+    "n": 28504,
+    "share_min": 21.8,
+    "country_min": "Finland",
+    "share_max": 55.2,
+    "country_max": "Vietnam"
+  },
+  {
+    "eaf": "EAF39",
+    "mean": 3.08,
+    "share": 35.9,
+    "n": 28504,
+    "share_min": 21,
+    "country_min": "Finland",
+    "share_max": 57,
+    "country_max": "Brazil"
+  },
+  {
+    "eaf": "EAF43",
+    "mean": 2.86,
+    "share": 34.1,
+    "n": 28504,
+    "share_min": 18.6,
+    "country_min": "South Korea",
+    "share_max": 52.6,
+    "country_max": "Philippines"
+  },
+  {
+    "eaf": "EAF38",
+    "mean": 2.97,
+    "share": 33.2,
+    "n": 28504,
+    "share_min": 16.7,
+    "country_min": "Finland",
+    "share_max": 55.4,
+    "country_max": "Vietnam"
+  },
+  {
+    "eaf": "EAF21",
+    "mean": 2.85,
+    "share": 31.4,
+    "n": 28504,
+    "share_min": 18.7,
+    "country_min": "Netherlands",
+    "share_max": 50.9,
+    "country_max": "India"
+  },
+  {
+    "eaf": "EAF30",
+    "mean": 2.73,
+    "share": 29.3,
+    "n": 28504,
+    "share_min": 13.1,
+    "country_min": "Finland",
+    "share_max": 53.7,
+    "country_max": "China"
+  },
+  {
+    "eaf": "EAF35",
+    "mean": 2.76,
+    "share": 29.1,
+    "n": 28504,
+    "share_min": 9.8,
+    "country_min": "Finland",
+    "share_max": 52.3,
+    "country_max": "Vietnam"
+  },
+  {
+    "eaf": "EAF02",
+    "mean": 2.72,
+    "share": 27,
+    "n": 8912,
+    "share_min": 16.8,
+    "country_min": "Germany",
+    "share_max": 53.8,
+    "country_max": "Türkiye"
+  },
+  {
+    "eaf": "EAF34",
+    "mean": 2.34,
+    "share": 25,
+    "n": 28504,
+    "share_min": 10.8,
+    "country_min": "Finland",
+    "share_max": 55.4,
+    "country_max": "Malaysia"
+  },
+  {
+    "eaf": "EAF27",
+    "mean": 2.64,
+    "share": 24.7,
+    "n": 28504,
+    "share_min": 12.4,
+    "country_min": "Japan",
+    "share_max": 45.9,
+    "country_max": "China"
+  },
+  {
+    "eaf": "EAF01",
+    "mean": 2.56,
+    "share": 23.9,
+    "n": 8904,
+    "share_min": 12.9,
+    "country_min": "United Kingdom",
+    "share_max": 39.2,
+    "country_max": "China"
+  },
+  {
+    "eaf": "EAF25",
+    "mean": 2.63,
+    "share": 23.4,
+    "n": 28504,
+    "share_min": 11.9,
+    "country_min": "Netherlands",
+    "share_max": 46.5,
+    "country_max": "India"
+  },
+  {
+    "eaf": "EAF26",
+    "mean": 2.19,
+    "share": 16.7,
+    "n": 28504,
+    "share_min": 6.6,
+    "country_min": "Finland",
+    "share_max": 39.5,
+    "country_max": "China"
+  }
+]

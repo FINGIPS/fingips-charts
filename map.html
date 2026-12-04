@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FINGIPS world map</title>
+<link rel="stylesheet" href="assets/fingips.css">
+</head>
+<body>
+<p class="fg-title">FINGIPS around the world</p>
+<p class="fg-subtitle">26 countries, surveyed in November and December 2025. Hover over a country for its number of respondents.</p>
+<div id="map" class="fg-chart"></div>
+<div class="fg-footer">
+  <span>Source: FINGIPS. Main sample = population and investor samples. The validation sample was collected in four countries only.</span>
+</div>
+<script src="lib/d3.min.js"></script>
+<script src="assets/fingips.js"></script>
+<script src="assets/map.js"></script>
+<script>
+buildMap({
+  dataFile: 'overview.json',
+ 
+  valueKey: 'n_main',
+  valueLabel: 'Respondents (main sample)',
+  details: [
+    { key: 'n_population', label: 'Population sample' },
+    { key: 'n_investor', label: 'Investor sample' },
+    { key: 'n_validation', label: 'Validation sample' }
+  ]
+});
+</script>
+</body>
+</html>

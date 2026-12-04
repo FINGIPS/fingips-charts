@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FINGIPS: most important equity allocation factors</title>
+<link rel="stylesheet" href="assets/fingips.css">
+<style>
+  .row { display: grid; grid-template-columns: minmax(180px, 44%) 1fr 48px; gap: 12px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--rule); }
+  .row-label { font-size: 13px; }
+  .row-label .code { color: var(--text-secondary); font-size: 12px; }
+  .track { position: relative; height: 18px; }
+  .track::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--rule); }
+  .range { position: absolute; top: 50%; height: 6px; transform: translateY(-50%); background: #b6d5f8; border-radius: 3px; }
+  .dot { position: absolute; top: 50%; width: 12px; height: 12px; border-radius: 50%; background: var(--series-1); border: 2px solid var(--surface); transform: translate(-50%, -50%); }
+  .score { text-align: right; font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 600; }
+  .scale { display: grid; grid-template-columns: minmax(180px, 44%) 1fr 48px; gap: 12px; font-size: 12px; color: var(--text-secondary); margin-top: 4px; }
+  .scale .ticks { position: relative; height: 16px; }
+  .scale .ticks span { position: absolute; transform: translateX(-50%); }
+  .key { font-size: 12px; color: var(--text-secondary); display: flex; gap: 16px; flex-wrap: wrap; margin: 4px 0 8px; }
+  .key span { display: inline-flex; align-items: center; gap: 6px; }
+</style>
+</head>
+<body>
+<p class="fg-title">What matters for how much people invest in stocks?</p>
+<p class="fg-subtitle">Share of respondents rating each equity allocation factor as very or extremely important (4 or 5 on a five-point scale): average across the 26 countries, and the range from the lowest to the highest country. Hover over a row for details.</p>
+<div id="view"></div>
+<div class="key"><span><span class="fg-swatch" style="background:var(--series-1);border-radius:50%"></span>Average across countries</span><span><span class="fg-swatch" style="background:#b6d5f8;height:6px"></span>Range across countries (lowest to highest)</span></div>
+<div id="rows"></div>
+<div class="scale"><span></span><div class="ticks" id="ticks"></div><span></span></div>
+<div class="fg-footer">
+  <span>Source: FINGIPS, November–December 2025; main sample (28,504 respondents); unweighted. Stock market participants (respondents holding stocks directly or indirectly) rated each factor’s importance for the share of their financial assets invested in stocks; nonparticipants rated its importance for not owning stocks. The 10-factor lists compare the 34 factors asked of all respondents; ten further factors were asked of subgroups only (marked NP: nonparticipants; P: participants; E: employed; H: homeowners) and appear under “All 44 factors”. Countries are weighted equally.</span>
+</div>
+<script src="lib/d3.min.js"></script>
+<script src="assets/fingips.js"></script>
+<script>
+Promise.all([FG.loadJSON('eaf_summary.json'), FG.loadJSON('eaf_labels.json')]).then(([summary, labels]) => {
+  const tip = FG.tooltip();
+  const rows = summary.map(s => Object.assign({}, s, { short: labels[s.eaf].short, label: labels[s.eaf].label, shown: labels[s.eaf].shown_to }));
+  function draw(view) {
+    // top/bottom/range lists compare the 34 factors asked of all respondents; "all" shows all 44
+    const universal = rows.filter(r => r.shown === 'all');
+    let list = rows.slice().sort((a, b) => b.share - a.share);
+    if (view === 'top') list = universal.slice().sort((a, b) => b.share - a.share).slice(0, 10);
+    if (view === 'bottom') list = universal.slice().sort((a, b) => a.share - b.share).slice(0, 10);
+    if (view === 'range') list = universal.slice().sort((a, b) => (b.share_max - b.share_min) - (a.share_max - a.share_min)).slice(0, 10);
+    const box = document.getElementById('rows');
+    box.innerHTML = '';
+    list.forEach(r => {
+      const div = document.createElement('div');
+      div.className = 'row';
+      div.innerHTML = `<div class="row-label"><strong>${r.short}</strong><br><span class="code">${r.label}</span></div>
+        <div class="track"><div class="range" style="left:${r.share_min}%;width:${r.share_max - r.share_min}%"></div>
+        <div class="dot" style="left:${r.share}%"></div></div>
+        <div class="score">${r.share.toFixed(1)}%</div>`;
+      div.addEventListener('mousemove', e => tip.show(`<b>${r.short}</b><table>
+        <tr><td>Average across countries</td><td class="v">${FG.fmt1(r.share)}%</td></tr>
+        <tr><td>Highest: ${r.country_max}</td><td class="v">${FG.fmt1(r.share_max)}%</td></tr>
+        <tr><td>Lowest: ${r.country_min}</td><td class="v">${FG.fmt1(r.share_min)}%</td></tr>
+        <tr><td class="muted">Mean rating (1–5)</td><td class="v muted">${FG.fmt2(r.mean)}</td></tr>
+        <tr><td class="muted">Respondents</td><td class="v muted">${FG.fmtInt(r.n)}</td></tr></table>`, e));
+      div.addEventListener('mouseleave', () => tip.hide());
+      box.appendChild(div);
+    });
+  }
+  const ticks = document.getElementById('ticks');
+  [0, 20, 40, 60, 80, 100].forEach(v => { const s = document.createElement('span'); s.style.left = v + '%'; s.textContent = v + '%'; ticks.appendChild(s); });
+  FG.choices(document.getElementById('view'), [
+    { key: 'top', label: '10 most important' },
+    { key: 'bottom', label: '10 least important' },
+    { key: 'range', label: '10 that differ most across countries' },
+    { key: 'all', label: 'All 44 factors' }], 'top', draw);
+  draw('top');
+}).catch(FG.fail);
+</script>
+</body>
+</html>

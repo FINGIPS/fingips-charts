@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FINGIPS: AI in financial decision making</title>
+<link rel="stylesheet" href="assets/fingips.css">
+</head>
+<body>
+<p class="fg-title">Artificial intelligence in financial decision making</p>
+<p class="fg-subtitle">How many investors use AI in their investment process, for which tasks, and why. Hover over a bar for details.</p>
+<div id="measure"></div>
+<p class="fg-subtitle" id="measure-note"></p>
+<div id="chart" class="fg-chart"></div>
+<div class="fg-footer">
+  <span>Source: FINGIPS, November–December 2025; investor sample (14,953 respondents); unweighted. AI users are investors who did not answer “I do not currently use AI in my investment process” in either AI question (7,351 respondents). Tasks and motivations are multiple-choice; shares are among AI users.</span>
+</div>
+<script src="lib/d3.min.js"></script>
+<script src="assets/fingips.js"></script>
+<script src="assets/ranked.js"></script>
+<script>
+const T = 'Share of AI users who use AI for this task.';
+const M = 'Share of AI users who report this motivation.';
+buildRanked({
+  dataFile: 'ai.json', nKey: 'n_investor', nLabel: 'Investors',
+  measures: [
+    { group: 'Adoption', key: 'adoption', label: 'Uses AI in the investment process', unit: '%', max: 100,
+      note: 'Share of investors who use AI in their investment process.' },
+    { group: 'Tasks (“I use AI …”)', key: 'task_selection', label: 'for stock or fund selection', unit: '%', max: 100, note: T, nKey: 'n_users' },
+    { group: 'Tasks (“I use AI …”)', key: 'task_timing', label: 'for deciding when to enter or exit the market', unit: '%', max: 100, note: T, nKey: 'n_users' },
+    { group: 'Tasks (“I use AI …”)', key: 'task_quality', label: 'for increasing portfolio quality', unit: '%', max: 100, note: T, nKey: 'n_users' },
+    { group: 'Tasks (“I use AI …”)', key: 'task_risk', label: 'for risk management', unit: '%', max: 100, note: T, nKey: 'n_users' },
+    { group: 'Tasks (“I use AI …”)', key: 'task_information', label: 'to collect information', unit: '%', max: 100, note: T, nKey: 'n_users' },
+    { group: 'Tasks (“I use AI …”)', key: 'task_learning', label: 'to learn about investing', unit: '%', max: 100, note: T, nKey: 'n_users' },
+    { group: 'Tasks (“I use AI …”)', key: 'task_recommendations', label: 'to receive investment recommendations', unit: '%', max: 100, note: T, nKey: 'n_users' },
+    { group: 'Motivations', key: 'mot_efficiency', label: 'AI saves time and/or money', unit: '%', max: 100, note: M, nKey: 'n_users' },
+    { group: 'Motivations', key: 'mot_information', label: 'AI provides better or more timely information', unit: '%', max: 100, note: M, nKey: 'n_users' },
+    { group: 'Motivations', key: 'mot_returns', label: 'AI helps to find good opportunities and higher returns', unit: '%', max: 100, note: M, nKey: 'n_users' },
+    { group: 'Motivations', key: 'mot_better_than_me', label: 'AI analyzes information better than I do', unit: '%', max: 100, note: M, nKey: 'n_users' },
+    { group: 'Motivations', key: 'mot_better_than_advisors', label: 'AI is better than human advisors', unit: '%', max: 100, note: M, nKey: 'n_users' },
+    { group: 'Motivations', key: 'mot_confidence', label: 'AI gives confidence to my decisions', unit: '%', max: 100, note: M, nKey: 'n_users' },
+    { group: 'Motivations', key: 'mot_debiasing', label: 'AI helps me reduce behavioral biases', unit: '%', max: 100, note: M, nKey: 'n_users' },
+    { group: 'Motivations', key: 'mot_social', label: 'I use AI because other people use it', unit: '%', max: 100, note: M, nKey: 'n_users' }
+  ]
+});
+</script>
+</body>
+</html>

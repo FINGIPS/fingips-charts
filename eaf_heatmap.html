@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FINGIPS: equity allocation factors by country</title>
+<link rel="stylesheet" href="assets/fingips.css">
+</head>
+<body>
+<p class="fg-title">Equity allocation factors by country</p>
+<p class="fg-subtitle">Importance of each equity allocation factor for how much respondents invest in stocks, or for not owning stocks, by country. Click a country name to sort the factors by that country; click “Average” to sort back. Hover over a cell for details.</p>
+<div id="measure"></div>
+<div id="chart" class="fg-chart"></div>
+<div class="fg-footer">
+  <span>Source: FINGIPS, November–December 2025; main sample (28,504 respondents); unweighted. The average weights countries equally. Ten factors were asked of subgroups only (NP: stock market nonparticipants; P: stock market participants; E: employed respondents; H: homeowners). Stock market participants hold stocks directly or indirectly.</span>
+</div>
+<script src="lib/d3.min.js"></script>
+<script src="assets/fingips.js"></script>
+<script>
+Promise.all([FG.loadJSON('eaf_country.json'), FG.loadJSON('eaf_summary.json'), FG.loadJSON('eaf_labels.json')])
+.then(([cells, summary, labels]) => {
+  const tip = FG.tooltip();
+  const SHOWN = { all: 'All respondents', NP: 'Stock market nonparticipants', P: 'Stock market participants', E: 'Employed respondents', H: 'Homeowners' };
+  const AVG = 'Average across countries';
+  const eafs = summary.map(d => d.eaf);
+  const overall = new Map(summary.map(d => [d.eaf, d]));
+  const countries = Array.from(new Set(cells.map(d => d.country))).sort((a, b) => a.localeCompare(b));
+  const val = new Map(cells.map(d => [d.country + '|' + d.eaf, d]));
+  const columns = [AVG].concat(countries);
+  let m = 'share', col = AVG;
+  FG.choices(document.getElementById('measure'), [
+    { key: 'share', label: 'Share rating it very or extremely important' },
+    { key: 'mean', label: 'Mean rating (1–5)' }], m, k => { m = k; draw(); });
+
+  const cw = 22, ch = 18, gap = 10, margin = { top: 112, right: 8, bottom: 8, left: 330 };
+  const width = margin.left + columns.length * cw + gap + margin.right;
+  const height = margin.top + eafs.length * ch + margin.bottom + 46;
+  const svg = d3.select('#chart').append('svg').attr('viewBox', `0 0 ${width} ${height}`).attr('width', '100%')
+    .attr('role', 'img').attr('aria-label', 'Heatmap of the importance of 44 equity allocation factors in 26 countries.');
+  const x = c => margin.left + columns.indexOf(c) * cw + (c === AVG ? 0 : gap);
+  const headers = svg.append('g').selectAll('text').data(columns).join('text')
+    .attr('transform', c => `translate(${x(c) + cw / 2 + 3}, ${margin.top - 6}) rotate(-90)`)
+    .attr('font-size', 11).text(c => c === AVG ? 'Average' : c)
+    .attr('tabindex', 0).attr('role', 'button').attr('aria-label', c => `Sort factors by ${c}`).style('cursor', 'pointer')
+    .on('click', (event, c) => { col = c; draw(); })
+    .on('keydown', (event, c) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); col = c; draw(); } });
+  const rowLabels = svg.append('g'), grid = svg.append('g');
+  const highlight = svg.append('rect').attr('fill', 'none').attr('stroke', '#191919').attr('stroke-width', 1.5).attr('pointer-events', 'none');
+  const lg = svg.append('g').attr('transform', `translate(${margin.left}, ${margin.top + eafs.length * ch + 18})`);
+  const lw = 200;
+  const grad = lg.append('defs').append('linearGradient').attr('id', 'grad');
+  FG.blues.forEach((c, i) => grad.append('stop').attr('offset', `${100 * i / (FG.blues.length - 1)}%`).attr('stop-color', c));
+
+  function draw() {
+    headers.attr('font-weight', c => c === col ? 700 : 400).attr('fill', c => c === col ? 'var(--text-primary)' : 'var(--text-secondary)');
+    const fmt = v => m === 'share' ? FG.fmt1(v) + '%' : FG.fmt2(v);
+    const cellsText = v => m === 'share' ? Math.round(v) : v.toFixed(1);
+    const get = (e, c) => c === AVG ? overall.get(e)[m] : val.get(c + '|' + e)[m];
+    const allVals = cells.map(d => d[m]);
+    const step = m === 'share' ? 10 : 0.5;
+    const lo = Math.floor(d3.min(allVals) / step) * step, hi = Math.ceil(d3.max(allVals) / step) * step;
+    const color = FG.sequential([lo, hi]), mid = (lo + hi) / 2;
+
+    const order = eafs.slice().sort((a, b) => get(b, col) - get(a, col));
+    const y = e => margin.top + order.indexOf(e) * ch;
+    rowLabels.selectAll('text').data(order, d => d).join('text')
+      .attr('x', margin.left - 8).attr('y', e => y(e) + ch / 2 + 4).attr('text-anchor', 'end')
+      .attr('font-size', 11.5).attr('fill', 'var(--text-primary)').text(e => labels[e].short)
+      .on('mousemove', (event, e) => tip.show(`<b>${labels[e].short}</b><div class="muted">${labels[e].label}</div>`, event))
+      .on('mouseleave', () => tip.hide());
+
+    const data = [];
+    order.forEach(e => columns.forEach(c => data.push({ c, e, v: get(e, c) })));
+    grid.selectAll('g').data(data, d => d.c + d.e).join(enter => {
+      const g = enter.append('g');
+      g.append('rect').attr('width', cw - 2).attr('height', ch - 2).attr('rx', 2);
+      g.filter(d => d.c === AVG).append('text').attr('x', (cw - 2) / 2).attr('y', ch / 2 + 2.5)
+        .attr('text-anchor', 'middle').attr('font-size', 8.5).attr('pointer-events', 'none');
+      return g;
+    })
+      .attr('transform', d => `translate(${x(d.c)}, ${y(d.e)})`)
+      .call(g => g.select('rect').attr('fill', d => color(d.v)))
+      .call(g => g.select('text').attr('fill', d => d.v > mid ? '#ffffff' : '#191919').text(d => cellsText(d.v)))
+      .on('mousemove', (event, d) => {
+        const lab = labels[d.e];
+        let h = `<b>${lab.short}</b><div class="muted">${lab.label}</div>`;
+        if (d.c === AVG) {
+          const s = overall.get(d.e);
+          h += `<table style="margin-top:6px"><tr><td>${AVG}</td><td class="v">${fmt(d.v)}</td></tr>
+            <tr><td>Highest: ${s.country_max}</td><td class="v">${FG.fmt1(s.share_max)}%</td></tr>
+            <tr><td>Lowest: ${s.country_min}</td><td class="v">${FG.fmt1(s.share_min)}%</td></tr>
+            <tr><td class="muted">Shown to</td><td class="v muted">${SHOWN[lab.shown_to]}</td></tr></table>`;
+        } else {
+          const cell = val.get(d.c + '|' + d.e);
+          h += `<div style="margin-top:6px"><b>${d.c}</b></div><table>
+            <tr><td>Very or extremely important</td><td class="v">${FG.fmt1(cell.share)}%</td></tr>
+            <tr><td>Mean rating (1–5)</td><td class="v">${FG.fmt2(cell.mean)}</td></tr>
+            <tr><td class="muted">Respondents</td><td class="v muted">${FG.fmtInt(cell.n)}</td></tr>
+            <tr><td class="muted">Shown to</td><td class="v muted">${SHOWN[lab.shown_to]}</td></tr></table>`;
+        }
+        tip.show(h, event);
+      })
+      .on('mouseleave', () => tip.hide());
+
+    highlight.attr('x', x(col) - 1).attr('y', margin.top - 1).attr('width', cw).attr('height', eafs.length * ch);
+
+    lg.selectAll('.lg').remove();
+    lg.append('rect').attr('class', 'lg').attr('width', lw).attr('height', 10).attr('rx', 2).attr('fill', 'url(#grad)');
+    lg.append('g').attr('class', 'lg').attr('transform', 'translate(0, 10)')
+      .call(d3.axisBottom(d3.scaleLinear().domain([lo, hi]).range([0, lw])).ticks(5).tickSize(3)
+        .tickFormat(d => m === 'share' ? d + '%' : d.toFixed(1)))
+      .call(g => g.select('.domain').remove())
+      .call(g => g.selectAll('text').attr('fill', 'var(--text-secondary)').attr('font-size', 11));
+    lg.append('text').attr('class', 'lg').attr('x', lw + 12).attr('y', 9).attr('font-size', 11).attr('fill', 'var(--text-secondary)')
+      .text(m === 'share' ? 'Share rating the factor very or extremely important' : 'Mean rating (1 = not important at all … 5 = extremely important)');
+  }
+  draw();
+}).catch(FG.fail);
+</script>
+</body>
+</html>

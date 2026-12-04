@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FINGIPS: similarity of equity allocation factor rankings across countries</title>
+<link rel="stylesheet" href="assets/fingips.css">
+</head>
+<body>
+<p class="fg-title">How similar are countries in what matters for investing in stocks?</p>
+<p class="fg-subtitle">Correlation between two countries’ rankings of the 44 equity allocation factors. Blue: more similar than the average pair; red: less similar. Black lines separate four groups of countries with similar rankings. Hover over a cell for details.</p>
+<div id="chart" class="fg-chart"></div>
+<div class="fg-footer">
+  <span>Source: FINGIPS, November–December 2025; main sample (28,504 respondents); unweighted. Each respondent’s ratings are standardized; factors are ranked by their country average; cells show Spearman rank correlations. Countries are ordered and grouped by hierarchical clustering (Ward’s method). The last column shows each country’s correlation with the average of all other countries.</span>
+</div>
+<script src="lib/d3.min.js"></script>
+<script src="assets/fingips.js"></script>
+<script>
+FG.loadJSON('eaf_corr.json').then(d => {
+  const tip = FG.tooltip();
+  const ord = d.order, n = ord.length, pm = d.pair_mean;
+  const cs = 22, gap = 14, restW = 44;
+  const margin = { top: 112, right: 12, bottom: 64, left: 112 };
+  const width = margin.left + n * cs + gap + restW + margin.right;
+  const height = margin.top + n * cs + margin.bottom;
+  const color = d3.scaleLinear().domain([0.4, pm, 1]).range(['#931621', '#ffffff', '#025cb9'])
+    .interpolate(d3.interpolateLab).clamp(true);
+  const f2 = v => v.toFixed(2);
+  const svg = d3.select('#chart').append('svg').attr('viewBox', `0 0 ${width} ${height}`).attr('width', '100%')
+    .attr('role', 'img').attr('aria-label', 'Heatmap of the correlations between the factor rankings of the 26 countries.');
+  const pos = i => i * cs;
+  const rpos = i => (n - 1 - i) * cs;   // rows bottom-up, as in the HHF paper (diagonal from bottom left to top right)
+  const g = svg.append('g').attr('transform', `translate(${margin.left}, ${margin.top})`);
+
+  const colLabels = g.append('g').selectAll('text').data(ord).join('text')
+    .attr('transform', (c, i) => `translate(${pos(i) + cs / 2 + 4}, -6) rotate(-90)`)
+    .attr('font-size', 11).attr('fill', 'var(--text-secondary)').text(c => c);
+  const rowLabels = g.append('g').selectAll('text').data(ord).join('text')
+    .attr('x', -6).attr('y', (c, i) => rpos(i) + cs / 2 + 4).attr('text-anchor', 'end')
+    .attr('font-size', 11.5).attr('fill', 'var(--text-primary)').text(c => c);
+  const emph = (a, b) => {
+    rowLabels.attr('font-weight', c => c === a ? 700 : 400);
+    colLabels.attr('font-weight', c => c === b ? 700 : 400).attr('fill', c => c === b ? 'var(--text-primary)' : 'var(--text-secondary)');
+  };
+
+  const cells = [];
+  ord.forEach((a, i) => ord.forEach((b, j) => cells.push({ a, b, i, j, v: d.rho[i][j] })));
+  g.append('g').selectAll('rect').data(cells).join('rect')
+    .attr('x', c => pos(c.j)).attr('y', c => rpos(c.i)).attr('width', cs - 1).attr('height', cs - 1)
+    .attr('fill', c => color(c.v))
+    .on('mousemove', (event, c) => {
+      emph(c.a, c.b);
+      if (c.a === c.b) { tip.show(`<b>${c.a}</b><div class="muted">Hover over another cell to compare two countries.</div>`, event); return; }
+      const rel = c.v > pm ? 'more similar than the average pair' : 'less similar than the average pair';
+      tip.show(`<b>${c.a} and ${c.b}</b><table>
+        <tr><td>Correlation of factor rankings</td><td class="v">${f2(c.v)}</td></tr>
+        <tr><td class="muted">Average across all pairs</td><td class="v muted">${f2(pm)}</td></tr></table>
+        <div class="muted" style="margin-top:4px">${rel}</div>`, event);
+    })
+    .on('mouseleave', () => { emph(null, null); tip.hide(); });
+
+  // cluster boundaries
+  const bounds = [];
+  d.cluster.forEach((k, i) => { if (i > 0 && k !== d.cluster[i - 1]) bounds.push(i); });
+  bounds.forEach(b => {
+    g.append('line').attr('x1', pos(b) - 0.5).attr('x2', pos(b) - 0.5).attr('y1', 0).attr('y2', n * cs - 1)
+      .attr('stroke', '#191919').attr('stroke-width', 1.5).attr('pointer-events', 'none');
+    g.append('line').attr('y1', rpos(b - 1) - 0.5).attr('y2', rpos(b - 1) - 0.5).attr('x1', 0).attr('x2', n * cs - 1)
+      .attr('stroke', '#191919').attr('stroke-width', 1.5).attr('pointer-events', 'none');
+  });
+
+  // correlation with all other countries
+  const rx = n * cs + gap;
+  ['Corr. with', 'all other', 'countries'].forEach((t, k) => g.append('text').attr('x', rx + restW / 2).attr('y', -34 + k * 13)
+    .attr('text-anchor', 'middle').attr('font-size', 10.5).attr('fill', 'var(--text-secondary)').text(t));
+  g.append('g').selectAll('text').data(ord).join('text')
+    .attr('x', rx + restW / 2).attr('y', (c, i) => rpos(i) + cs / 2 + 4).attr('text-anchor', 'middle')
+    .attr('font-size', 11.5).attr('font-variant-numeric', 'tabular-nums').attr('fill', 'var(--text-primary)')
+    .text(c => f2(d.rest[c]))
+    .on('mousemove', (event, c) => {
+      emph(c, null);
+      tip.show(`<b>${c}</b><table><tr><td>Correlation with the average<br>of all other countries</td><td class="v">${f2(d.rest[c])}</td></tr></table>`, event);
+    })
+    .on('mouseleave', () => { emph(null, null); tip.hide(); });
+
+  // legend
+  const lw = 240, lg = g.append('g').attr('transform', `translate(0, ${n * cs + 24})`);
+  const grad = lg.append('defs').append('linearGradient').attr('id', 'grad');
+  d3.range(0, 1.0001, 0.05).forEach(t => grad.append('stop').attr('offset', `${t * 100}%`).attr('stop-color', color(0.4 + 0.6 * t)));
+  lg.append('rect').attr('width', lw).attr('height', 10).attr('rx', 2).attr('fill', 'url(#grad)');
+  lg.append('g').attr('transform', 'translate(0, 10)')
+    .call(d3.axisBottom(d3.scaleLinear().domain([0.4, 1]).range([0, lw])).tickValues([0.4, 0.5, 0.6, pm, 0.9, 1]).tickSize(3).tickFormat(f2))
+    .call(s => s.select('.domain').remove())
+    .call(s => s.selectAll('text').attr('fill', 'var(--text-secondary)').attr('font-size', 11));
+  lg.append('text').attr('x', lw + 12).attr('y', 9).attr('font-size', 11).attr('fill', 'var(--text-secondary)')
+    .text(`Spearman correlation (white = average pair, ${f2(pm)})`);
+
+}).catch(FG.fail);
+</script>
+</body>
+</html>
