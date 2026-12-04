@@ -69,7 +69,7 @@ Promise.all([FG.loadJSON('eaf_summary.json'), FG.loadJSON('eaf_labels.json')]).t
         <div class="track"><div class="range" style="left:${r.share_min}%;width:${r.share_max - r.share_min}%"></div>
         <div class="dot" style="left:${r.share}%"></div></div>
         <div class="score">${r.share.toFixed(1)}%</div>`;
-      div.addEventListener('mousemove', e => tip.show(`<b>${r.short}</b>${compact ? `<br><span class="muted">${r.label}</span>` : ''}<table>
+      div.addEventListener('mousemove', e => tip.show(`<b>${r.short}</b>${compact ? `<div class="muted" style="margin: -2px 0 6px">${r.label}</div>` : ''}<table>
         <tr><td>Average across countries</td><td class="v">${FG.fmt1(r.share)}%</td></tr>
         <tr><td>Highest: ${r.country_max}</td><td class="v">${FG.fmt1(r.share_max)}%</td></tr>
         <tr><td>Lowest: ${r.country_min}</td><td class="v">${FG.fmt1(r.share_min)}%</td></tr>
