@@ -32,7 +32,7 @@
 <div id="rows"></div>
 <div class="scale"><span></span><div class="ticks" id="ticks"></div><span></span></div>
 <div class="fg-footer">
-  <span>Main sample (28,504 respondents). Stock market participants rated each factor’s importance for the share of their financial assets invested in stocks; nonparticipants for not owning stocks. Most and least important: the 35 factors asked of all respondents. Differ most: standard deviation across countries of the mean standardized rating (z-score). Categories follow Choi and Robertson (2020).</span>
+  <span>Main sample (28,504 respondents). Stock market participants rated each factor’s importance for the share of their financial assets invested in stocks; nonparticipants for not owning stocks. Nine factors were asked of subgroups only (marked “only …”). Differ most: standard deviation across countries of the mean standardized rating (z-score). Categories follow Choi and Robertson (2020).</span>
 </div>
 <script src="lib/d3.min.js"></script>
 <script src="assets/fingips.js"></script>
@@ -45,12 +45,11 @@ Promise.all([FG.loadJSON('eaf_summary.json'), FG.loadJSON('eaf_labels.json')]).t
   const rows = summary.map(s => Object.assign({}, s, { short: labels[s.eaf].short, label: labels[s.eaf].label,
                                                      shown: labels[s.eaf].shown_to, group: labels[s.eaf].group }));
   function draw(view) {
-    // top/bottom by share (as in HHF Figure 1), among the 35 factors asked of all respondents;
+    // top/bottom by share (as in HHF Figure 1), all 44 factors;
     // "differ most" by the between-country SD of z-scores, all 44 factors (as in HHF Figure 4); "all" shows all 44
-    const universal = rows.filter(r => r.shown === 'all');
     let list = rows.slice().sort((a, b) => b.share - a.share);
-    if (view === 'top') list = universal.slice().sort((a, b) => b.share - a.share).slice(0, 10);
-    if (view === 'bottom') list = universal.slice().sort((a, b) => a.share - b.share).slice(0, 10);
+    if (view === 'top') list = list.slice(0, 10);
+    if (view === 'bottom') list = list.slice(-10).reverse();
     if (view === 'range') list = rows.slice().sort((a, b) => b.z_sd - a.z_sd).slice(0, 10);
     if (GROUPS.includes(view)) list = rows.filter(r => r.group === view).sort((a, b) => b.share - a.share);
     // "all": all 44 factors by category, as in HHF Figure 1; compact rows (full wording on hover)

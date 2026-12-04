@@ -28,7 +28,7 @@
 <div class="key"><span><span class="fg-swatch" style="background:var(--series-1)"></span>Selected country</span><span><span style="display:inline-block;height:12px;border-left:2px dashed #191919"></span>All countries</span></div>
 <div id="profile" class="profile" aria-live="polite"></div>
 <div class="fg-footer">
-  <span>Asset holdings, financial literacy, and factors: main sample (population and investor samples). AI use: investor sample. Factors: share rating the factor very or extremely important, among the 35 factors asked of all respondents. All countries: average across the 26 countries.</span>
+  <span>Asset holdings, financial literacy, and factors: main sample (population and investor samples). AI use: investor sample. Factors: share rating the factor very or extremely important, among all 44 factors (some asked of subgroups only). All countries: average across the 26 countries.</span>
 </div>
 <script src="lib/d3.min.js"></script>
 <script src="assets/fingips.js"></script>
@@ -44,6 +44,7 @@ Promise.all(['overview', 'ownership', 'finlit', 'ai', 'eaf_country', 'eaf_summar
   const select = document.getElementById('country');
   names.forEach(n => { const o = document.createElement('option'); o.value = n; o.textContent = n; select.appendChild(o); });
 
+  const ONLY = { NP: 'only nonparticipants', P: 'only participants', E: 'only employed', H: 'only homeowners' };
   const bar = (label, v, ref, unit = '%', max = 100) => {
     const f = x => unit === '%' ? FG.fmt1(x) + '%' : FG.fmt2(x);
     return `<div class="row"><div>${label}</div>
@@ -55,7 +56,7 @@ Promise.all(['overview', 'ownership', 'finlit', 'ai', 'eaf_country', 'eaf_summar
     select.value = c;
     outline(c);
     const o = find(overview, c), w = find(own, c), wa = find(own, ALL), l = find(finlit, c), la = find(finlit, ALL), a = find(ai, c), aa = find(ai, ALL);
-    const top = eafCountry.filter(d => d.country === c && labels[d.eaf].shown_to === 'all').sort((x, y) => y.share - x.share).slice(0, 5);
+    const top = eafCountry.filter(d => d.country === c).sort((x, y) => y.share - x.share).slice(0, 5);
     let h = `<h2>${c}</h2><p class="sub">${FG.fmtInt(o.n_main)} respondents in the main sample (population sample ${FG.fmtInt(o.n_population)}, investor sample ${FG.fmtInt(o.n_investor)})${o.n_validation ? `; validation sample ${FG.fmtInt(o.n_validation)}` : ''}.</p>`;
     h += '<h3>Asset holdings (share of respondents)</h3>';
     [['equity_direct', 'Direct equity (individual stocks)'], ['equity_indirect', 'Indirect equity (equity funds and ETFs)'],
@@ -69,7 +70,7 @@ Promise.all(['overview', 'ownership', 'finlit', 'ai', 'eaf_country', 'eaf_summar
     h += '<h3>Artificial intelligence</h3>';
     h += bar('Investors using AI in their investment process', a.adoption, aa.adoption);
     h += '<h3>Most important equity allocation factors</h3>';
-    top.forEach((d, i) => { h += bar(`${i + 1}. ${labels[d.eaf].short}`, d.share, avg.get(d.eaf)); });
+    top.forEach((d, i) => { h += bar(`${i + 1}. ${labels[d.eaf].short}${ONLY[labels[d.eaf].shown_to] ? ` <i class="muted">${ONLY[labels[d.eaf].shown_to]}</i>` : ''}`, d.share, avg.get(d.eaf)); });
     document.getElementById('profile').innerHTML = h;
   }
 
