@@ -8,10 +8,10 @@
 </head>
 <body>
 <p class="fg-title">How similar are countries in what matters for investing in stocks?</p>
-<p class="fg-subtitle">Correlation between two countries’ rankings of the 44 equity allocation factors. Blue: more similar than the average pair; red: less similar. Black lines separate four groups of countries with similar rankings. Hover over a cell for details.</p>
+<p class="fg-subtitle">Spearman correlation between two countries’ rankings of the 44 factors. Blue: above the average pair (0.77); red: below. Black lines mark four clusters. Hover over a cell for details.</p>
 <div id="chart" class="fg-chart"></div>
 <div class="fg-footer">
-  <span>Source: FINGIPS, November–December 2025; main sample (28,504 respondents); unweighted. Each respondent’s ratings are standardized; factors are ranked by their country average; cells show Spearman rank correlations. Countries are ordered and grouped by hierarchical clustering (Ward’s method). The last column shows each country’s correlation with the average of all other countries.</span>
+  <span>Main sample (28,504 respondents). Rankings by the country mean of within-respondent standardized ratings (z-scores). Order and clusters: hierarchical clustering (Ward’s method). Last column: correlation with the average of all other countries.</span>
 </div>
 <script src="lib/d3.min.js"></script>
 <script src="assets/fingips.js"></script>
