@@ -27,7 +27,7 @@
 <body>
 <div class="tabs" role="tablist" aria-label="Data Explorer sections" id="tabs"></div>
 <div id="panels"></div>
-<p class="fg-footer" style="margin: 2px 16px 8px">All statistics are unweighted and descriptive.</p>
+<p class="fg-footer" style="margin: 2px 16px 8px">All statistics are unweighted and descriptive. The main sample includes an investor sample, and, as with other online panels, the samples are best described as representing the online population in each country.</p>
 <script src="assets/fingips.js"></script>
 <script>
 // Sections of the Data Explorer. Each chart is one of the standalone chart pages, loaded on first view.
@@ -35,7 +35,7 @@ const SECTIONS = [
   { id: 'surveyed', label: 'Countries', charts: [{ src: 'countries.html', title: 'World map and country profiles' }] },
   { id: 'own', label: 'Asset holdings', charts: [{ src: 'ownership.html', title: 'Asset holdings by country' }] },
   { id: 'finlit', label: 'Financial literacy', charts: [{ src: 'finlit.html', title: 'Financial literacy by country' }] },
-  { id: 'factors', label: 'Investing in stocks',
+  { id: 'factors', label: 'Equity allocation factors',
     intro: 'Respondents rated how important 44 factors are for how much of their money they invest in stocks, or for why they do not own stocks.',
     charts: [
       { src: 'eaf_top.html', title: 'Most and least important factors', label: 'Most and least important' },

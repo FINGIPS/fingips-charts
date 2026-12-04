@@ -68,7 +68,7 @@ Promise.all(['overview', 'ownership', 'finlit', 'ai', 'eaf_country', 'eaf_summar
     h += bar('Average number of correct answers (0–5)', l.mean_correct, la.mean_correct, '', 5);
     h += '<h3>Artificial intelligence</h3>';
     h += bar('Investors using AI in their investment process', a.adoption, aa.adoption);
-    h += '<h3>Most important factors for investing in stocks</h3>';
+    h += '<h3>Most important equity allocation factors</h3>';
     top.forEach((d, i) => { h += bar(`${i + 1}. ${labels[d.eaf].short}`, d.share, avg.get(d.eaf)); });
     document.getElementById('profile').innerHTML = h;
   }
