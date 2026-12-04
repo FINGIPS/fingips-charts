@@ -23,13 +23,13 @@
 </head>
 <body>
 <p class="fg-title">What matters for how much people invest in stocks?</p>
-<p class="fg-subtitle">Share of respondents rating each equity allocation factor as very or extremely important (4 or 5 on a five-point scale): average across the 26 countries, and the range from the lowest to the highest country. Hover over a row for details.</p>
+<p class="fg-subtitle">Factors ranked by relative importance (average standardized rating). Bars show the share of respondents rating each factor as very or extremely important (4 or 5 on a five-point scale): average across the 26 countries, and the range from the lowest to the highest country. Hover over a row for details.</p>
 <div id="view"></div>
 <div class="key"><span><span class="fg-swatch" style="background:var(--series-1);border-radius:50%"></span>Average across countries</span><span><span class="fg-swatch" style="background:#b6d5f8;height:6px"></span>Range across countries (lowest to highest)</span></div>
 <div id="rows"></div>
 <div class="scale"><span></span><div class="ticks" id="ticks"></div><span></span></div>
 <div class="fg-footer">
-  <span>Source: FINGIPS, November–December 2025; main sample (28,504 respondents); unweighted. Stock market participants (respondents holding stocks directly or indirectly) rated each factor’s importance for the share of their financial assets invested in stocks; nonparticipants rated its importance for not owning stocks. The 10-factor lists compare the 35 factors asked of all respondents; nine further factors were asked of subgroups only (marked NP: nonparticipants; P: participants; E: employed; H: homeowners) and appear under “All 44 factors”. “Differ most” ranks factors by the gap between the highest and the lowest country. Countries are weighted equally.</span>
+  <span>Source: FINGIPS, November–December 2025; main sample (28,504 respondents); unweighted. Stock market participants (respondents holding stocks directly or indirectly) rated each factor’s importance for the share of their financial assets invested in stocks; nonparticipants rated its importance for not owning stocks. Nine factors were asked of subgroups only (marked NP: nonparticipants; P: participants; E: employed; H: homeowners). Relative importance: each respondent’s ratings are standardized (minus the respondent’s average rating, divided by its standard deviation) and averaged within each country; “Differ most” ranks factors by the standard deviation of these country averages. Countries are weighted equally.</span>
 </div>
 <script src="lib/d3.min.js"></script>
 <script src="assets/fingips.js"></script>
@@ -38,12 +38,11 @@ Promise.all([FG.loadJSON('eaf_summary.json'), FG.loadJSON('eaf_labels.json')]).t
   const tip = FG.tooltip();
   const rows = summary.map(s => Object.assign({}, s, { short: labels[s.eaf].short, label: labels[s.eaf].label, shown: labels[s.eaf].shown_to }));
   function draw(view) {
-    // top/bottom/range lists compare the 35 factors asked of all respondents; "all" shows all 44
-    const universal = rows.filter(r => r.shown === 'all');
-    let list = rows.slice().sort((a, b) => b.share - a.share);
-    if (view === 'top') list = universal.slice().sort((a, b) => b.share - a.share).slice(0, 10);
-    if (view === 'bottom') list = universal.slice().sort((a, b) => a.share - b.share).slice(0, 10);
-    if (view === 'range') list = universal.slice().sort((a, b) => (b.share_max - b.share_min) - (a.share_max - a.share_min)).slice(0, 10);
+    // ranked by the average z-score (all 44 factors); "differ most" by the between-country SD of z-scores
+    let list = rows.slice().sort((a, b) => b.z - a.z);
+    if (view === 'top') list = list.slice(0, 10);
+    if (view === 'bottom') list = list.slice(-10).reverse();
+    if (view === 'range') list = rows.slice().sort((a, b) => b.z_sd - a.z_sd).slice(0, 10);
     const box = document.getElementById('rows');
     box.innerHTML = '';
     list.forEach(r => {
@@ -57,6 +56,8 @@ Promise.all([FG.loadJSON('eaf_summary.json'), FG.loadJSON('eaf_labels.json')]).t
         <tr><td>Average across countries</td><td class="v">${FG.fmt1(r.share)}%</td></tr>
         <tr><td>Highest: ${r.country_max}</td><td class="v">${FG.fmt1(r.share_max)}%</td></tr>
         <tr><td>Lowest: ${r.country_min}</td><td class="v">${FG.fmt1(r.share_min)}%</td></tr>
+        <tr><td class="muted">Relative importance (z-score)</td><td class="v muted">${FG.fmt2(r.z)}</td></tr>
+        <tr><td class="muted">Between-country SD</td><td class="v muted">${FG.fmt2(r.z_sd)}</td></tr>
         <tr><td class="muted">Mean rating (1–5)</td><td class="v muted">${FG.fmt2(r.mean)}</td></tr>
         <tr><td class="muted">Respondents</td><td class="v muted">${FG.fmtInt(r.n)}</td></tr></table>`, e));
       div.addEventListener('mouseleave', () => tip.hide());
