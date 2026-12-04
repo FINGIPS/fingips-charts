@@ -7,9 +7,9 @@
   --text-secondary: #5c5c5c;
   --rule: #e3e3e3;
   --no-data: #ececec;
-  --focus: #1b64be;
+  --focus: #4a6fa5;
   /* categorical slots, fixed order (reference palette, light) */
-  --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600;
+  --series-1: #4a6fa5; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600;
   --series-5: #ee7fac; --series-6: #008a17; --series-7: #6a4ce2;
 }
 * { box-sizing: border-box; }

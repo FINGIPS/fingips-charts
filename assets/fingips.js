@@ -4,7 +4,7 @@ window.FG = (function () {
   const series = [1, 2, 3, 4, 5, 6, 7].map(i => css.getPropertyValue(`--series-${i}`).trim());
 
   // Sequential blue ramp (reference palette steps 100 -> 700).
-  const blues = ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac', '#0e3d7e'];
+  const blues = ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#4a6fa5', '#1757ac', '#0e3d7e'];
   const sequential = (domain) => d3.scaleLinear()
     .domain(d3.range(blues.length).map(i => domain[0] + i * (domain[1] - domain[0]) / (blues.length - 1)))
     .range(blues).clamp(true);

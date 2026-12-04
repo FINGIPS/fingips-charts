@@ -11,7 +11,9 @@
   .row-label .code { color: var(--text-secondary); font-size: 12px; }
   .track { position: relative; height: 18px; }
   .track::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--rule); }
-  .range { position: absolute; top: 50%; height: 6px; transform: translateY(-50%); background: #b6d5f8; border-radius: 3px; }
+  .range { position: absolute; top: 50%; height: 6px; transform: translateY(-50%); background: #c9d3df; border-radius: 3px; }
+  .only { font-size: 12px; font-style: italic; font-weight: 400; color: var(--text-secondary); }
+  .cat { font-weight: 700; font-size: 14px; padding: 14px 0 4px; border-bottom: 1px solid var(--rule); }
   .dot { position: absolute; top: 50%; width: 12px; height: 12px; border-radius: 50%; background: var(--series-1); border: 2px solid var(--surface); transform: translate(-50%, -50%); }
   .score { text-align: right; font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 600; }
   .scale { display: grid; grid-template-columns: minmax(180px, 44%) 1fr 48px; gap: 12px; font-size: 12px; color: var(--text-secondary); margin-top: 4px; }
@@ -25,18 +27,22 @@
 <p class="fg-title">What matters for how much people invest in stocks?</p>
 <p class="fg-subtitle">Share of respondents rating each equity allocation factor as very or extremely important (4 or 5 on a five-point scale): average across the 26 countries, and the range from the lowest to the highest country. Hover over a row for details.</p>
 <div id="view"></div>
-<div class="key"><span><span class="fg-swatch" style="background:var(--series-1);border-radius:50%"></span>Average across countries</span><span><span class="fg-swatch" style="background:#b6d5f8;height:6px"></span>Range across countries (lowest to highest)</span></div>
+<div class="key"><span><span class="fg-swatch" style="background:var(--series-1);border-radius:50%"></span>Average across countries</span><span><span class="fg-swatch" style="background:#c9d3df;height:6px"></span>Range across countries (lowest to highest)</span></div>
 <div id="rows"></div>
 <div class="scale"><span></span><div class="ticks" id="ticks"></div><span></span></div>
 <div class="fg-footer">
-  <span>Source: FINGIPS, November–December 2025; main sample (28,504 respondents); unweighted. Stock market participants (respondents holding stocks directly or indirectly) rated each factor’s importance for the share of their financial assets invested in stocks; nonparticipants rated its importance for not owning stocks. The most and least important lists compare the 35 factors asked of all respondents; nine further factors were asked of subgroups only (marked NP: nonparticipants; P: participants; E: employed; H: homeowners). “Differ most” ranks all 44 factors by how much their relative importance varies across countries: each respondent’s ratings are standardized (minus the respondent’s average rating, divided by its standard deviation), averaged within each country, and the factors are ranked by the standard deviation of these country averages. Countries are weighted equally.</span>
+  <span>Source: FINGIPS, November–December 2025; main sample (28,504 respondents); unweighted. Stock market participants (respondents holding stocks directly or indirectly) rated each factor’s importance for the share of their financial assets invested in stocks; nonparticipants rated its importance for not owning stocks. The most and least important lists compare the 35 factors asked of all respondents; nine further factors were asked of subgroups only (marked “only …”). The categories follow Choi and Robertson (2020). “Differ most” ranks all 44 factors by how much their relative importance varies across countries: each respondent’s ratings are standardized (minus the respondent’s average rating, divided by its standard deviation), averaged within each country, and the factors are ranked by the standard deviation of these country averages. Countries are weighted equally.</span>
 </div>
 <script src="lib/d3.min.js"></script>
 <script src="assets/fingips.js"></script>
 <script>
 Promise.all([FG.loadJSON('eaf_summary.json'), FG.loadJSON('eaf_labels.json')]).then(([summary, labels]) => {
   const tip = FG.tooltip();
-  const rows = summary.map(s => Object.assign({}, s, { short: labels[s.eaf].short, label: labels[s.eaf].label, shown: labels[s.eaf].shown_to }));
+  const ONLY = { NP: 'only nonparticipants', P: 'only participants', E: 'only employed', H: 'only homeowners' };
+  const GROUPS = ['Neoclassical asset pricing factors', 'Background risks and assets', 'Expected return beliefs',
+                  'Nonstandard preferences', 'Social and personal factors', 'Miscellaneous factors'];
+  const rows = summary.map(s => Object.assign({}, s, { short: labels[s.eaf].short, label: labels[s.eaf].label,
+                                                     shown: labels[s.eaf].shown_to, group: labels[s.eaf].group }));
   function draw(view) {
     // top/bottom by share (as in HHF Figure 1), among the 35 factors asked of all respondents;
     // "differ most" by the between-country SD of z-scores, all 44 factors (as in HHF Figure 4); "all" shows all 44
@@ -45,12 +51,13 @@ Promise.all([FG.loadJSON('eaf_summary.json'), FG.loadJSON('eaf_labels.json')]).t
     if (view === 'top') list = universal.slice().sort((a, b) => b.share - a.share).slice(0, 10);
     if (view === 'bottom') list = universal.slice().sort((a, b) => a.share - b.share).slice(0, 10);
     if (view === 'range') list = rows.slice().sort((a, b) => b.z_sd - a.z_sd).slice(0, 10);
+    if (GROUPS.includes(view)) list = rows.filter(r => r.group === view).sort((a, b) => b.share - a.share);
     const box = document.getElementById('rows');
     box.innerHTML = '';
     list.forEach(r => {
       const div = document.createElement('div');
       div.className = 'row';
-      div.innerHTML = `<div class="row-label"><strong>${r.short}</strong><br><span class="code">${r.label}</span></div>
+      div.innerHTML = `<div class="row-label"><strong>${r.short}</strong>${ONLY[r.shown] ? ` <span class="only">${ONLY[r.shown]}</span>` : ''}<br><span class="code">${r.label}</span></div>
         <div class="track"><div class="range" style="left:${r.share_min}%;width:${r.share_max - r.share_min}%"></div>
         <div class="dot" style="left:${r.share}%"></div></div>
         <div class="score">${r.share.toFixed(1)}%</div>`;
@@ -72,7 +79,7 @@ Promise.all([FG.loadJSON('eaf_summary.json'), FG.loadJSON('eaf_labels.json')]).t
     { key: 'top', label: '10 most important' },
     { key: 'bottom', label: '10 least important' },
     { key: 'range', label: '10 that differ most across countries' },
-    { key: 'all', label: 'All 44 factors' }], 'top', draw);
+    ...GROUPS.map(g => ({ key: g, label: g.replace(' factors', '').replace(/^./, c => c.toUpperCase()), group: 'By category' }))], 'top', draw);
   draw('top');
 }).catch(FG.fail);
 </script>

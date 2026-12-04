@@ -23,7 +23,7 @@ FG.loadJSON('eaf_corr.json').then(d => {
   const margin = { top: 112, right: 12, bottom: 64, left: 112 };
   const width = margin.left + n * cs + gap + restW + margin.right;
   const height = margin.top + n * cs + margin.bottom;
-  const color = d3.scaleLinear().domain([0.4, pm, 1]).range(['#931621', '#ffffff', '#025cb9'])
+  const color = d3.scaleLinear().domain([0.4, pm, 1]).range(['#b44a46', '#ffffff', '#3d5f94'])
     .interpolate(d3.interpolateLab).clamp(true);
   const f2 = v => v.toFixed(2);
   const svg = d3.select('#chart').append('svg').attr('viewBox', `0 0 ${width} ${height}`).attr('width', '100%')

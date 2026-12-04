@@ -1,223 +1,267 @@
 {
- "_note": "Wording of the U.S. English version (Appendix B of the documentation); 'the US' is replaced by 'my country'. shown_to: all, NP = nonparticipants only, P = stock market participants only, E = employed respondents, H = homeowners. short: label used in the HHF paper (Figure 1 and Table B.1, draft of 4 December 2026); bracketed tags mark subgroups.",
+ "_note": "Wording of the U.S. English version (Appendix B of the documentation); 'the US' is replaced by 'my country'. shown_to: all, NP = nonparticipants only, P = stock market participants only, E = employed respondents, H = homeowners. short: label used in the HHF paper (Figure 1 and Table B.1, draft of 4 December 2026); group: category in HHF Figure 1 (following Choi and Robertson, 2020).",
  "EAF01": {
-  "short": "Intended to invest but never got around to it [NP]",
+  "short": "Intended to invest but never got around to it",
   "label": "I intended to invest in stocks but never got around to it",
-  "shown_to": "NP"
+  "shown_to": "NP",
+  "group": "Social and personal factors"
  },
  "EAF02": {
-  "short": "Don’t like to think about my finances [NP]",
+  "short": "Don’t like to think about my finances",
   "label": "I don't like to think about my finances",
-  "shown_to": "NP"
+  "shown_to": "NP",
+  "group": "Social and personal factors"
  },
  "EAF03": {
-  "short": "Wealth too small [NP]",
+  "short": "Wealth too small",
   "label": "The amount of money I have available to invest in stocks is too small",
-  "shown_to": "NP"
+  "shown_to": "NP",
+  "group": "Background risks and assets"
  },
  "EAF04": {
   "short": "Return covariance with marginal utility of money",
   "label": "Concern that when I especially need the money, the stock market will tend to drop",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Neoclassical asset pricing factors"
  },
  "EAF05": {
   "short": "Return covariance with marginal utility of consumption",
   "label": "Concern that when I have to cut my spending, the stock market will tend to drop",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Neoclassical asset pricing factors"
  },
  "EAF06": {
   "short": "Short-run economic downturn risk",
   "label": "Concern that when bad news or uncertainty arrives about my country's standard of living over the next year, the stock market will tend to drop",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Neoclassical asset pricing factors"
  },
  "EAF07": {
   "short": "Long-run economic downturn risk",
   "label": "Concern that when bad news or uncertainty arrives about my country's standard of living over the five years starting one year from now, the stock market will tend to drop",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Neoclassical asset pricing factors"
  },
  "EAF08": {
   "short": "Consumption composition risk",
   "label": "Concern that when the quality of my physical living situation is dropping faster than the rest of my material quality of life, the stock market will tend to drop",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Neoclassical asset pricing factors"
  },
  "EAF09": {
   "short": "Economic disaster risk",
   "label": "Concern that in an economic disaster (GDP shrinking by more than 10% in a year), money in stocks would lose more value than money in a bank savings account",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Neoclassical asset pricing factors"
  },
  "EAF10": {
-  "short": "Labor income risk [E]",
+  "short": "Labor income risk",
   "label": "Concern that I (or my spouse/partner) might become unemployed, receive a pay cut, or not receive an expected pay increase",
-  "shown_to": "E"
+  "shown_to": "E",
+  "group": "Background risks and assets"
  },
  "EAF11": {
-  "short": "Home value risk [H]",
+  "short": "Home value risk",
   "label": "Concern that my home value might fall",
-  "shown_to": "H"
+  "shown_to": "H",
+  "group": "Background risks and assets"
  },
  "EAF12": {
   "short": "Nonfinancial risk",
   "label": "Concern that my nonfinancial assets other than my home, such as my small business, might lose value",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Background risks and assets"
  },
  "EAF13": {
   "short": "Health expense risk",
   "label": "The risk of expenses due to illness or injury to me or someone else in my family",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Background risks and assets"
  },
  "EAF14": {
-  "short": "Stocks as inflation hedge [P]",
+  "short": "Stocks as inflation hedge",
   "label": "A belief that stocks are attractive because when my living expenses increase unexpectedly, the stock market will tend to rise as well",
-  "shown_to": "P"
+  "shown_to": "P",
+  "group": "Background risks and assets"
  },
  "EAF15": {
-  "short": "Nonfinancial assets cushion portfolio losses [P]",
+  "short": "Nonfinancial assets cushion portfolio losses",
   "label": "A belief that I can afford to take more risks because my nonfinancial assets will cushion me against losses in my financial portfolio",
-  "shown_to": "P"
+  "shown_to": "P",
+  "group": "Background risks and assets"
  },
  "EAF16": {
   "short": "Human capital",
   "label": "The difference between the money I have available to invest now and all the money I (and my spouse/partner) expect to earn in wages over the rest of my life",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Background risks and assets"
  },
  "EAF17": {
-  "short": "Years left until retirement [E]",
+  "short": "Years left until retirement",
   "label": "The number of years I (and my spouse/partner) have left until retirement",
-  "shown_to": "E"
+  "shown_to": "E",
+  "group": "Background risks and assets"
  },
  "EAF18": {
   "short": "Time until significant nonretirement expense",
   "label": "How soon I will have significant expenses (like a car purchase or a down payment on a home)",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Background risks and assets"
  },
  "EAF19": {
   "short": "Consumption commitments",
   "label": "My fixed expenses (like mortgage payments, rent, car payments, utility bills) that are difficult to adjust in the short run",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Neoclassical asset pricing factors"
  },
  "EAF20": {
   "short": "Internal habit",
   "label": "The difference between my current material standard of living and the level I am used to",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Nonstandard preferences"
  },
  "EAF21": {
   "short": "External habit",
   "label": "The difference between my current material standard of living and the level everybody else around me has experienced recently",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Nonstandard preferences"
  },
  "EAF22": {
   "short": "Return-risk uncertainty",
   "label": "I don't have a good sense of the average returns and risks of investing in stocks",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Nonstandard preferences"
  },
  "EAF23": {
   "short": "Loss aversion",
   "label": "The possibility of even small losses on my stock investments makes me worry",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Nonstandard preferences"
  },
  "EAF24": {
   "short": "Advice from professional financial advisers",
   "label": "Advice from a professional financial adviser I hired",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Social and personal factors"
  },
  "EAF25": {
   "short": "Advice from traditional media",
   "label": "Advice from a book or a newspaper or magazine article I read, or from somebody on TV or radio",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Social and personal factors"
  },
  "EAF26": {
   "short": "Advice from social media",
   "label": "Advice from social media content (e.g., Facebook, Twitter/X, YouTube, Reddit, TikTok)",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Social and personal factors"
  },
  "EAF27": {
   "short": "Advice from friends, family, or coworkers",
   "label": "Advice from a friend, family member, or coworker",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Social and personal factors"
  },
  "EAF28": {
   "short": "Personal experience investing in stocks",
   "label": "Feelings, attitudes, and beliefs about the stock market from my personal experiences of investing in it",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Social and personal factors"
  },
  "EAF29": {
   "short": "Experience of living through returns",
   "label": "Feelings, attitudes, and beliefs about the stock market from living through stock market ups and downs",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Social and personal factors"
  },
  "EAF30": {
   "short": "Stock market returns before being born",
   "label": "What I know about the stock market's returns during the decades before I was born",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Miscellaneous factors"
  },
  "EAF31": {
   "short": "Lack of knowledge about how to invest",
   "label": "My lack of knowledge about how to invest",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Social and personal factors"
  },
  "EAF32": {
   "short": "Lack of trustworthy adviser",
   "label": "Difficulty in finding a trustworthy advisor",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Social and personal factors"
  },
  "EAF33": {
   "short": "Low trust in market participants",
   "label": "Concern that companies, managers, brokers, or other market participants might cheat me out of my investments",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Social and personal factors"
  },
  "EAF34": {
   "short": "Religion",
   "label": "My religious beliefs, values, and experiences",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Social and personal factors"
  },
  "EAF35": {
   "short": "Rule of thumb",
   "label": "A rule of thumb (e.g., \"100 minus your age in stocks\")",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Miscellaneous factors"
  },
  "EAF36": {
   "short": "Stocks take too long to liquidate in emergency",
   "label": "Concern that stock investments will take too long to convert into spendable cash in an emergency",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Miscellaneous factors"
  },
  "EAF37": {
   "short": "Need cash on hand for routine expenses",
   "label": "The amount of cash I need to have in hand to pay routine expenses",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Miscellaneous factors"
  },
  "EAF38": {
   "short": "Low returns have momentum",
   "label": "A belief that low stock market returns tend to be followed by low stock market returns",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Expected return beliefs"
  },
  "EAF39": {
   "short": "Low returns mean-revert",
   "label": "A belief that low stock market returns tend to be followed by high stock market returns",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Expected return beliefs"
  },
  "EAF40": {
   "short": "Expected returns now lower than usual",
   "label": "A belief that the returns I can expect from investing in stocks right now are lower than usual",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Expected return beliefs"
  },
  "EAF41": {
-  "short": "Expected returns now higher than usual [P]",
+  "short": "Expected returns now higher than usual",
   "label": "A belief that the returns I can expect from investing in stocks right now are higher than usual",
-  "shown_to": "P"
+  "shown_to": "P",
+  "group": "Expected return beliefs"
  },
  "EAF42": {
   "short": "Climate risk",
   "label": "Concern that with extreme weather events, rising sea levels, rising carbon regulations, or shifts in energy markets, the stock market tends to drop",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Miscellaneous factors"
  },
  "EAF43": {
   "short": "Biodiversity risk",
   "label": "Concern that with deforestation, disappearing animal species, or damaged ecosystems, the stock market tends to drop",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Miscellaneous factors"
  },
  "EAF44": {
   "short": "Capital income tax",
   "label": "Concern that taxes on capital income from stocks reduce the benefits of investing in stocks",
-  "shown_to": "all"
+  "shown_to": "all",
+  "group": "Background risks and assets"
  }
 }
