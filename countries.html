@@ -70,7 +70,7 @@ Promise.all(['overview', 'ownership', 'finlit', 'ai', 'eaf_country', 'eaf_summar
     h += '<h3>Artificial intelligence</h3>';
     h += bar('Investors using AI in their investment process', a.adoption, aa.adoption);
     h += '<h3>Most important equity allocation factors</h3>';
-    top.forEach((d, i) => { h += bar(`${i + 1}. ${labels[d.eaf].short}${ONLY[labels[d.eaf].shown_to] ? ` <i class="muted">${ONLY[labels[d.eaf].shown_to]}</i>` : ''}`, d.share, avg.get(d.eaf)); });
+    top.forEach((d, i) => { h += bar(`${i + 1}. ${labels[d.eaf].short}${ONLY[labels[d.eaf].shown_to] ? ` <i style="color: var(--text-secondary); font-size: 12px">${ONLY[labels[d.eaf].shown_to]}</i>` : ''}`, d.share, avg.get(d.eaf)); });
     document.getElementById('profile').innerHTML = h;
   }
 
