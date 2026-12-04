@@ -1,5 +1,5 @@
 {
- "_note": "Wording of the U.S. English version (Appendix B of the documentation); 'the US' is replaced by 'my country'. shown_to: all, NP = nonparticipants only, P = stock market participants only, E = employed respondents, H = homeowners. short: label used in the HHF paper (Fig1_redesign/short_labels_CH_QO.csv); bracketed tags mark subgroups.",
+ "_note": "Wording of the U.S. English version (Appendix B of the documentation); 'the US' is replaced by 'my country'. shown_to: all, NP = nonparticipants only, P = stock market participants only, E = employed respondents, H = homeowners. short: label used in the HHF paper (Figure 1 and Table B.1, draft of 4 December 2026); bracketed tags mark subgroups.",
  "EAF01": {
   "short": "Intended to invest but never got around to it [NP]",
   "label": "I intended to invest in stocks but never got around to it",
@@ -66,12 +66,12 @@
   "shown_to": "all"
  },
  "EAF14": {
-  "short": "Stocks are an inflation hedge [P]",
+  "short": "Stocks as inflation hedge [P]",
   "label": "A belief that stocks are attractive because when my living expenses increase unexpectedly, the stock market will tend to rise as well",
   "shown_to": "P"
  },
  "EAF15": {
-  "short": "Nonfinancial assets cushion losses in financial assets [P]",
+  "short": "Nonfinancial assets cushion portfolio losses [P]",
   "label": "A belief that I can afford to take more risks because my nonfinancial assets will cushion me against losses in my financial portfolio",
   "shown_to": "P"
  },
@@ -116,7 +116,7 @@
   "shown_to": "all"
  },
  "EAF24": {
-  "short": "Advice from a professional financial adviser",
+  "short": "Advice from professional financial advisers",
   "label": "Advice from a professional financial adviser I hired",
   "shown_to": "all"
  },
@@ -131,12 +131,12 @@
   "shown_to": "all"
  },
  "EAF27": {
-  "short": "Advice from a friend, family member, or coworker",
+  "short": "Advice from friends, family, or coworkers",
   "label": "Advice from a friend, family member, or coworker",
   "shown_to": "all"
  },
  "EAF28": {
-  "short": "Personal experience investing in the stock market",
+  "short": "Personal experience investing in stocks",
   "label": "Feelings, attitudes, and beliefs about the stock market from my personal experiences of investing in it",
   "shown_to": "all"
  },
@@ -176,7 +176,7 @@
   "shown_to": "all"
  },
  "EAF36": {
-  "short": "Stocks take too long to convert to cash in emergency",
+  "short": "Stocks take too long to liquidate in emergency",
   "label": "Concern that stock investments will take too long to convert into spendable cash in an emergency",
   "shown_to": "all"
  },

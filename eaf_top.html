@@ -29,7 +29,7 @@
 <div id="rows"></div>
 <div class="scale"><span></span><div class="ticks" id="ticks"></div><span></span></div>
 <div class="fg-footer">
-  <span>Source: FINGIPS, November–December 2025; main sample (28,504 respondents); unweighted. Stock market participants (respondents holding stocks directly or indirectly) rated each factor’s importance for the share of their financial assets invested in stocks; nonparticipants rated its importance for not owning stocks. The 10-factor lists compare the 34 factors asked of all respondents; ten further factors were asked of subgroups only (marked NP: nonparticipants; P: participants; E: employed; H: homeowners) and appear under “All 44 factors”. Countries are weighted equally.</span>
+  <span>Source: FINGIPS, November–December 2025; main sample (28,504 respondents); unweighted. Stock market participants (respondents holding stocks directly or indirectly) rated each factor’s importance for the share of their financial assets invested in stocks; nonparticipants rated its importance for not owning stocks. The 10-factor lists compare the 35 factors asked of all respondents; nine further factors were asked of subgroups only (marked NP: nonparticipants; P: participants; E: employed; H: homeowners) and appear under “All 44 factors”. “Differ most” ranks factors by the gap between the highest and the lowest country. Countries are weighted equally.</span>
 </div>
 <script src="lib/d3.min.js"></script>
 <script src="assets/fingips.js"></script>
@@ -38,7 +38,7 @@ Promise.all([FG.loadJSON('eaf_summary.json'), FG.loadJSON('eaf_labels.json')]).t
   const tip = FG.tooltip();
   const rows = summary.map(s => Object.assign({}, s, { short: labels[s.eaf].short, label: labels[s.eaf].label, shown: labels[s.eaf].shown_to }));
   function draw(view) {
-    // top/bottom/range lists compare the 34 factors asked of all respondents; "all" shows all 44
+    // top/bottom/range lists compare the 35 factors asked of all respondents; "all" shows all 44
     const universal = rows.filter(r => r.shown === 'all');
     let list = rows.slice().sort((a, b) => b.share - a.share);
     if (view === 'top') list = universal.slice().sort((a, b) => b.share - a.share).slice(0, 10);

@@ -48,7 +48,7 @@ function buildRanked(config) {
         .on('mousemove', (event, d) => tip.show(`<b>${d.country}</b><table>
             <tr><td>${m.label}</td><td class="v">${fmt(d[key])}</td></tr>
             <tr><td class="muted">${ALL}</td><td class="v muted">${fmt(all[key])}</td></tr>
-            <tr><td class="muted">${config.nLabel}</td><td class="v muted">${FG.fmtInt(d[nKey])}</td></tr></table>`, event))
+            <tr><td class="muted">${m.nLabel || config.nLabel}</td><td class="v muted">${FG.fmtInt(d[nKey])}</td></tr></table>`, event))
         .on('mouseleave', () => tip.hide());
       labels.selectAll('text').data(sorted, d => d.country).join('text')
         .attr('x', d => x(d[key]) + 5).attr('y', d => y(d.country) + y.bandwidth() / 2 + 4)
