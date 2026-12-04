@@ -14,6 +14,7 @@
   .range { position: absolute; top: 50%; height: 6px; transform: translateY(-50%); background: #c9d3df; border-radius: 3px; }
   .only { font-size: 12px; font-style: italic; font-weight: 400; color: var(--text-secondary); }
   .cat { font-weight: 700; font-size: 14px; padding: 14px 0 4px; border-bottom: 1px solid var(--rule); }
+  .compact .row { padding: 3px 0; }
   .dot { position: absolute; top: 50%; width: 12px; height: 12px; border-radius: 50%; background: var(--series-1); border: 2px solid var(--surface); transform: translate(-50%, -50%); }
   .score { text-align: right; font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 600; }
   .scale { display: grid; grid-template-columns: minmax(180px, 44%) 1fr 48px; gap: 12px; font-size: 12px; color: var(--text-secondary); margin-top: 4px; }
@@ -52,16 +53,23 @@ Promise.all([FG.loadJSON('eaf_summary.json'), FG.loadJSON('eaf_labels.json')]).t
     if (view === 'bottom') list = universal.slice().sort((a, b) => a.share - b.share).slice(0, 10);
     if (view === 'range') list = rows.slice().sort((a, b) => b.z_sd - a.z_sd).slice(0, 10);
     if (GROUPS.includes(view)) list = rows.filter(r => r.group === view).sort((a, b) => b.share - a.share);
+    // "all": all 44 factors by category, as in HHF Figure 1; compact rows (full wording on hover)
+    const compact = view === 'all';
+    if (compact) list = GROUPS.flatMap(g => rows.filter(r => r.group === g).sort((a, b) => b.share - a.share));
     const box = document.getElementById('rows');
     box.innerHTML = '';
-    list.forEach(r => {
+    box.classList.toggle('compact', compact);
+    list.forEach((r, i) => {
+      if (compact && (i === 0 || list[i - 1].group !== r.group)) {
+        const h = document.createElement('div'); h.className = 'cat'; h.textContent = r.group; box.appendChild(h);
+      }
       const div = document.createElement('div');
       div.className = 'row';
-      div.innerHTML = `<div class="row-label"><strong>${r.short}</strong>${ONLY[r.shown] ? ` <span class="only">${ONLY[r.shown]}</span>` : ''}<br><span class="code">${r.label}</span></div>
+      div.innerHTML = `<div class="row-label"><strong>${r.short}</strong>${ONLY[r.shown] ? ` <span class="only">${ONLY[r.shown]}</span>` : ''}${compact ? '' : `<br><span class="code">${r.label}</span>`}</div>
         <div class="track"><div class="range" style="left:${r.share_min}%;width:${r.share_max - r.share_min}%"></div>
         <div class="dot" style="left:${r.share}%"></div></div>
         <div class="score">${r.share.toFixed(1)}%</div>`;
-      div.addEventListener('mousemove', e => tip.show(`<b>${r.short}</b><table>
+      div.addEventListener('mousemove', e => tip.show(`<b>${r.short}</b>${compact ? `<br><span class="muted">${r.label}</span>` : ''}<table>
         <tr><td>Average across countries</td><td class="v">${FG.fmt1(r.share)}%</td></tr>
         <tr><td>Highest: ${r.country_max}</td><td class="v">${FG.fmt1(r.share_max)}%</td></tr>
         <tr><td>Lowest: ${r.country_min}</td><td class="v">${FG.fmt1(r.share_min)}%</td></tr>
@@ -79,6 +87,7 @@ Promise.all([FG.loadJSON('eaf_summary.json'), FG.loadJSON('eaf_labels.json')]).t
     { key: 'top', label: '10 most important' },
     { key: 'bottom', label: '10 least important' },
     { key: 'range', label: '10 that differ most across countries' },
+    { key: 'all', label: 'All', group: 'By category' },
     ...GROUPS.map(g => ({ key: g, label: g.replace(' factors', '').replace(/^./, c => c.toUpperCase()), group: 'By category' }))], 'top', draw);
   draw('top');
 }).catch(FG.fail);
